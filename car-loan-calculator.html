@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Car Loan Calculator Pakistan — Monthly Installment &amp; Total Cost | Hisaab Kitab</title>
-<meta name="description" content="Calculate your monthly car loan installment in Pakistan. Enter vehicle price, down payment, tenure and markup rate to see your exact EMI, total interest, and total cost.">
+<meta name="description" content="Estimate your monthly car loan installment, total interest and financing cost in Pakistan using vehicle price, down payment, tenure and markup rate.">
 <link rel="canonical" href="https://hisaabkitab.net/car-loan-calculator.html">
 <meta property="og:title" content="Car Loan Calculator Pakistan — Hisaab Kitab">
 <meta property="og:description" content="Calculate your monthly car loan installment, total interest, and total cost.">
@@ -127,19 +127,19 @@
     <div class="card">
       <form id="form-car">
         <div class="field-row">
-          <label>Vehicle price<span class="hint">The full on-road price of the car</span></label>
+          <label for="c-price">Vehicle price<span class="hint">The full on-road price of the car</span></label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="c-price" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Down payment</label>
+          <label for="c-down">Down payment</label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="c-down" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Annual markup / interest rate</label>
+          <label for="c-rate">Annual markup / interest rate</label>
           <div class="field-box"><input type="number" inputmode="decimal" id="c-rate" placeholder="0" min="0" step="0.1"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
         <div class="field-row">
-          <label>Loan tenure</label>
+          <label for="c-years">Loan tenure</label>
           <div class="field-box">
             <select id="c-years">
               <option value="1">1 year</option><option value="2">2 years</option>
@@ -200,7 +200,7 @@
       <div class="related">
         <a href="index.html">All calculators</a>
         <a href="home-loan-calculator.html">Home loan calculator</a>
-        <a href="emi-calculator.html">General EMI calculator</a>
+        <a href="/#emi-tab">General EMI calculator (select EMI)</a>
       </div>
     </div>
   </div>
