@@ -99,8 +99,8 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="logo" href="index.html"><span class="mark">₨</span><span class="name">Hisaab Kitab</span></a>
-    <nav class="site-nav"><a href="index.html">Calculators</a><a href="index.html#guides-section">Guides</a><a href="about.html">About</a></nav>
+    <a class="logo" href="/"><span class="mark">₨</span><span class="name">Hisaab Kitab</span></a>
+    <nav class="site-nav"><a href="/">Calculators</a><a href="/#guides-section">Guides</a><a href="about.html">About</a></nav>
   </header>
 
   <div class="pagehead">
@@ -126,19 +126,19 @@
     <div class="card">
       <form id="form-home">
         <div class="field-row">
-          <label>Property price</label>
+          <label for="h-price">Property price</label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="h-price" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Down payment</label>
+          <label for="h-down">Down payment</label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="h-down" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Annual markup / interest rate</label>
+          <label for="h-rate">Annual markup / interest rate</label>
           <div class="field-box"><input type="number" inputmode="decimal" id="h-rate" placeholder="0" min="0" step="0.1"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
         <div class="field-row">
-          <label>Loan tenure</label>
+          <label for="h-years">Loan tenure</label>
           <div class="field-box">
             <select id="h-years">
               <option value="5">5 years</option><option value="10">10 years</option>
@@ -196,7 +196,7 @@
     <div class="inner">
       <h2>Related calculators</h2>
       <div class="related">
-        <a href="index.html">All calculators</a>
+        <a href="/">All calculators</a>
         <a href="car-loan-calculator.html">Car loan calculator</a>
         <a href="/#emi-tab">General EMI calculator (select EMI)</a>
       </div>
@@ -205,7 +205,7 @@
 
   <footer>
     Estimates only — not professional financial advice.<br>
-    Hisaab Kitab · <a href="index.html">All calculators</a> · <a href="about.html">About</a>
+    Hisaab Kitab · <a href="/">All calculators</a> · <a href="about.html">About</a>
   </footer>
 
 <script>
