@@ -209,12 +209,12 @@
 <body>
 
   <header class="site-header">
-    <a class="logo" href="index.html">
+    <a class="logo" href="/">
       <span class="mark">₨</span>
       <span class="name">Hisaab Kitab</span>
     </a>
     <nav class="site-nav">
-      <a href="index.html" class="current">Calculators</a>
+      <a href="/" class="current">Calculators</a>
       <a href="#guides-section">Guides</a>
       <a href="about.html">About</a>
     </nav>
@@ -274,27 +274,27 @@
       <p class="lede">Zakat is due at 2.5% on wealth held for a full lunar year, above the nisab threshold. Enter what you own below.</p>
       <form id="form-zakat">
         <div class="field-row">
-          <label>Cash in hand &amp; bank balances<span class="hint">Savings, current accounts, cash at home</span></label>
+          <label for="z-cash">Cash in hand &amp; bank balances<span class="hint">Savings, current accounts, cash at home</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="z-cash" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Gold &amp; silver value<span class="hint">Current market value of jewellery and bullion held</span></label>
+          <label for="z-gold">Gold &amp; silver value<span class="hint">Current market value of jewellery and bullion held</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="z-gold" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Business stock &amp; receivables<span class="hint">Saleable inventory, money owed to you that's collectible</span></label>
+          <label for="z-stock">Business stock &amp; receivables<span class="hint">Saleable inventory, money owed to you that's collectible</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="z-stock" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Other investments<span class="hint">Stocks, savings certificates, crypto held for a year</span></label>
+          <label for="z-inv">Other investments<span class="hint">Stocks, savings certificates, crypto held for a year</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="z-inv" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Debts you owe<span class="hint">Short-term liabilities due, subtracted from your total</span></label>
+          <label for="z-debt">Debts you owe<span class="hint">Short-term liabilities due, subtracted from your total</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="z-debt" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Nisab threshold<span class="hint">Check today's value online — silver nisab is the safer default</span></label>
+          <label for="z-nisab">Nisab threshold<span class="hint">Check today's value online — silver nisab is the safer default</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="z-nisab" placeholder="e.g. 175000" min="0"></div>
         </div>
         <button type="button" class="btn" onclick="calcZakat()">Calculate Zakat</button>
@@ -319,7 +319,7 @@
       <p class="lede">FBR slabs for salaried individuals, FY 2026-27 (effective 1 July 2026). Enter your gross salary before deductions.</p>
       <form id="form-tax">
         <div class="field-row">
-          <label>Salary period</label>
+          <label for="t-period">Salary period</label>
           <div class="field-box">
             <select id="t-period">
               <option value="monthly">Monthly gross</option>
@@ -328,7 +328,7 @@
           </div>
         </div>
         <div class="field-row">
-          <label>Gross salary<span class="hint">Before tax, before any deductions</span></label>
+          <label for="t-salary">Gross salary<span class="hint">Before tax, before any deductions</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="t-salary" placeholder="0" min="0"></div>
         </div>
         <button type="button" class="btn" onclick="calcTax()">Calculate tax</button>
@@ -354,15 +354,15 @@
       <p class="lede">Work out your monthly installment for any loan, car finance, or buy-now-pay-later plan.</p>
       <form id="form-emi">
         <div class="field-row">
-          <label>Loan amount<span class="hint">Principal you're borrowing or financing</span></label>
+          <label for="e-principal">Loan amount<span class="hint">Principal you're borrowing or financing</span></label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="e-principal" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Annual interest / markup rate<span class="hint">As quoted by the bank or dealer</span></label>
+          <label for="e-rate">Annual interest / markup rate<span class="hint">As quoted by the bank or dealer</span></label>
           <div class="field-box"><input type="number" inputmode="decimal" id="e-rate" placeholder="0" min="0" step="0.1"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
         <div class="field-row">
-          <label>Tenure<span class="hint">Length of the loan, in months</span></label>
+          <label for="e-months">Tenure<span class="hint">Length of the loan, in months</span></label>
           <div class="field-box"><input type="number" inputmode="decimal" id="e-months" placeholder="0" min="1"><span class="prefix" style="margin-left:6px;margin-right:0">months</span></div>
         </div>
         <button type="button" class="btn" onclick="calcEmi()">Calculate installment</button>
@@ -387,19 +387,19 @@
       <p class="lede">Vehicle price, down payment, and tenure — see your exact monthly installment.</p>
       <form id="form-carloan">
         <div class="field-row">
-          <label>Vehicle price<span class="hint">The full on-road price of the car</span></label>
+          <label for="c-price">Vehicle price<span class="hint">The full on-road price of the car</span></label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="c-price" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Down payment</label>
+          <label for="c-down">Down payment</label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="c-down" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Annual markup rate</label>
+          <label for="c-rate">Annual markup rate</label>
           <div class="field-box"><input type="number" inputmode="decimal" id="c-rate" placeholder="0" min="0" step="0.1"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
         <div class="field-row">
-          <label>Loan tenure</label>
+          <label for="c-years">Loan tenure</label>
           <div class="field-box">
             <select id="c-years">
               <option value="1">1 year</option><option value="2">2 years</option>
@@ -426,19 +426,19 @@
       <p class="lede">Property price, down payment, and tenure — see your exact monthly installment.</p>
       <form id="form-homeloan">
         <div class="field-row">
-          <label>Property price</label>
+          <label for="h-price">Property price</label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="h-price" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Down payment</label>
+          <label for="h-down">Down payment</label>
           <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="h-down" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
-          <label>Annual markup rate</label>
+          <label for="h-rate">Annual markup rate</label>
           <div class="field-box"><input type="number" inputmode="decimal" id="h-rate" placeholder="0" min="0" step="0.1"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
         <div class="field-row">
-          <label>Loan tenure</label>
+          <label for="h-years">Loan tenure</label>
           <div class="field-box">
             <select id="h-years">
               <option value="5">5 years</option><option value="10">10 years</option>
@@ -464,7 +464,7 @@
       <p class="lede">See your monthly in-hand pay after FBR income tax, based on FY 2026-27 slabs.</p>
       <form id="form-salary">
         <div class="field-row">
-          <label>Monthly gross salary<span class="hint">Your total monthly package before deductions</span></label>
+          <label for="s-salary">Monthly gross salary<span class="hint">Your total monthly package before deductions</span></label>
           <div class="field-box"><span class="prefix">Rs</span><input type="number" inputmode="decimal" id="s-salary" placeholder="0" min="0"></div>
         </div>
         <button type="button" class="btn" onclick="calcSalary()">Calculate take-home</button>
@@ -494,22 +494,22 @@
       </div>
       <div id="mode-find">
         <form>
-          <div class="field-row"><label>This number</label><div class="field-box"><input type="number" inputmode="decimal" id="f-x" placeholder="0"></div></div>
-          <div class="field-row"><label>Is what percent of this number</label><div class="field-box"><input type="number" inputmode="decimal" id="f-y" placeholder="0"></div></div>
+          <div class="field-row"><label for="f-x">This number</label><div class="field-box"><input type="number" inputmode="decimal" id="f-x" placeholder="0"></div></div>
+          <div class="field-row"><label for="f-y">Is what percent of this number</label><div class="field-box"><input type="number" inputmode="decimal" id="f-y" placeholder="0"></div></div>
         </form>
         <div class="result show"><div class="result-main"><span class="label">Result</span><span class="amount num" id="f-result">0%</span></div></div>
       </div>
       <div id="mode-change" style="display:none">
         <form>
-          <div class="field-row"><label>Original value</label><div class="field-box"><input type="number" inputmode="decimal" id="pc-from" placeholder="0"></div></div>
-          <div class="field-row"><label>New value</label><div class="field-box"><input type="number" inputmode="decimal" id="pc-to" placeholder="0"></div></div>
+          <div class="field-row"><label for="pc-from">Original value</label><div class="field-box"><input type="number" inputmode="decimal" id="pc-from" placeholder="0"></div></div>
+          <div class="field-row"><label for="pc-to">New value</label><div class="field-box"><input type="number" inputmode="decimal" id="pc-to" placeholder="0"></div></div>
         </form>
         <div class="result show"><div class="result-main"><span class="label" id="pc-label">Change</span><span class="amount num" id="pc-result">0%</span></div></div>
       </div>
       <div id="mode-apply" style="display:none">
         <form>
-          <div class="field-row"><label>Starting number</label><div class="field-box"><input type="number" inputmode="decimal" id="a-num" placeholder="0"></div></div>
-          <div class="field-row"><label>Percent to add/subtract<span class="hint">Use a negative number to subtract</span></label><div class="field-box"><input type="number" inputmode="decimal" id="a-pct" placeholder="0"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div></div>
+          <div class="field-row"><label for="a-num">Starting number</label><div class="field-box"><input type="number" inputmode="decimal" id="a-num" placeholder="0"></div></div>
+          <div class="field-row"><label for="a-pct">Percent to add/subtract<span class="hint">Use a negative number to subtract</span></label><div class="field-box"><input type="number" inputmode="decimal" id="a-pct" placeholder="0"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div></div>
         </form>
         <div class="result show"><div class="result-main"><span class="label">Result</span><span class="amount num" id="a-result">0</span></div></div>
       </div>
@@ -520,8 +520,8 @@
       <h2>Discount calculator</h2>
       <p class="lede">Original price and discount percentage — see the final price and total savings.</p>
       <form>
-        <div class="field-row"><label>Original price</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="d-price" placeholder="0" min="0"></div></div>
-        <div class="field-row"><label>Discount</label><div class="field-box"><input type="number" inputmode="decimal" id="d-pct" placeholder="0" min="0" max="100"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div></div>
+        <div class="field-row"><label for="d-price">Original price</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="d-price" placeholder="0" min="0"></div></div>
+        <div class="field-row"><label for="d-pct">Discount</label><div class="field-box"><input type="number" inputmode="decimal" id="d-pct" placeholder="0" min="0" max="100"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div></div>
       </form>
       <div class="result show">
         <div class="result-main"><span class="label">Final price</span><span class="amount num" id="d-final">Rs 0</span></div>
@@ -537,9 +537,9 @@
       <h2>Break-even calculator</h2>
       <p class="lede">Fixed costs, price, and variable cost per unit — find your break-even point.</p>
       <form>
-        <div class="field-row"><label>Fixed costs<span class="hint">Rent, salaries, etc. per month</span></label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-fixed" placeholder="0" min="0"></div></div>
-        <div class="field-row"><label>Selling price per unit</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-price" placeholder="0" min="0"></div></div>
-        <div class="field-row"><label>Variable cost per unit</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-cost" placeholder="0" min="0"></div></div>
+        <div class="field-row"><label for="be-fixed">Fixed costs<span class="hint">Rent, salaries, etc. per month</span></label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-fixed" placeholder="0" min="0"></div></div>
+        <div class="field-row"><label for="be-price">Selling price per unit</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-price" placeholder="0" min="0"></div></div>
+        <div class="field-row"><label for="be-cost">Variable cost per unit</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-cost" placeholder="0" min="0"></div></div>
       </form>
       <div class="result show">
         <div class="result-main"><span class="label">Break-even point</span><span class="amount num" id="be-units">0 units</span></div>
@@ -555,8 +555,8 @@
       <h2>Profit margin calculator</h2>
       <p class="lede">Cost and selling price — see profit, margin %, and markup %.</p>
       <form>
-        <div class="field-row"><label>Cost price</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="p-cost" placeholder="0" min="0"></div></div>
-        <div class="field-row"><label>Selling price</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="p-sell" placeholder="0" min="0"></div></div>
+        <div class="field-row"><label for="p-cost">Cost price</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="p-cost" placeholder="0" min="0"></div></div>
+        <div class="field-row"><label for="p-sell">Selling price</label><div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="p-sell" placeholder="0" min="0"></div></div>
       </form>
       <div class="result show">
         <div class="result-main"><span class="label">Profit per unit</span><span class="amount num" id="p-profit">Rs 0</span></div>
@@ -574,12 +574,12 @@
       <form id="form-currency">
         <div class="swap-row">
           <div>
-            <label style="font-size:12.5px;color:var(--ink-soft);display:block;margin-bottom:6px;font-weight:600;">Amount</label>
+            <label for="fx-amount" style="font-size:12.5px;color:var(--ink-soft);display:block;margin-bottom:6px;font-weight:600;">Amount</label>
             <div class="field-box"><input type="number" inputmode="decimal" id="fx-amount" value="1" min="0"></div>
           </div>
           <button type="button" class="swap-btn" id="fx-swap" title="Swap currencies">⇄</button>
           <div>
-            <label style="font-size:12.5px;color:var(--ink-soft);display:block;margin-bottom:6px;font-weight:600;">Currency</label>
+            <label for="fx-from" style="font-size:12.5px;color:var(--ink-soft);display:block;margin-bottom:6px;font-weight:600;">Currency</label>
             <div class="field-box">
               <select id="fx-from">
                 <option value="PKR">PKR — Pakistani Rupee</option>
@@ -597,7 +597,7 @@
           </div>
         </div>
         <div class="field-row">
-          <label>Convert to</label>
+          <label for="fx-to">Convert to</label>
           <div class="field-box">
             <select id="fx-to">
               <option value="USD">USD — US Dollar</option>
@@ -680,15 +680,32 @@
     salary:'page-salary', percentage:'page-percentage', discount:'page-discount', breakeven:'page-breakeven',
     margin:'page-margin', currency:'page-currency'
   };
-  tabs.forEach(tab=>{
-    tab.addEventListener('click', ()=>{
-      tabs.forEach(t=>t.setAttribute('aria-selected','false'));
-      tab.setAttribute('aria-selected','true');
-      Object.values(pages).forEach(id=>document.getElementById(id).style.display='none');
-      document.getElementById(pages[tab.dataset.tab]).style.display='block';
-      if(tab.dataset.tab === 'currency') loadFx();
-    });
-  });
+  function activateTab(tab) {
+    tabs.forEach(t=>t.setAttribute('aria-selected','false'));
+    tab.setAttribute('aria-selected','true');
+    Object.values(pages).forEach(id=>document.getElementById(id).style.display='none');
+    document.getElementById(pages[tab.dataset.tab]).style.display='block';
+    if(tab.dataset.tab === 'currency') loadFx();
+  }
+
+  tabs.forEach(tab=>tab.addEventListener('click', ()=>activateTab(tab)));
+
+  const emiTab = document.getElementById('emi-tab');
+  let tabBeforeEmiFragment;
+
+  function syncEmiFragment() {
+    if (window.location.hash === '#emi-tab') {
+      const selectedTab = document.querySelector('.pill-tab[aria-selected="true"]');
+      if (selectedTab && selectedTab !== emiTab) tabBeforeEmiFragment = selectedTab;
+      activateTab(emiTab);
+    } else if (window.location.hash === '' && tabBeforeEmiFragment) {
+      if (emiTab.getAttribute('aria-selected') === 'true') activateTab(tabBeforeEmiFragment);
+      tabBeforeEmiFragment = undefined;
+    }
+  }
+
+  window.addEventListener('hashchange', syncEmiFragment);
+  syncEmiFragment();
 
   function fmt(n){
     n = Math.round(n);
