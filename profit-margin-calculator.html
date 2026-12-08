@@ -3,23 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profit Margin Calculator — Cost, Markup &amp; Margin | Hisaab Kitab</title>
-<meta name="description" content="Calculate your profit margin, markup percentage, and profit amount from cost price and selling price. Free calculator for shop owners and small businesses in Pakistan.">
+<title>Profit Margin and Markup Calculator for Pricing | Hisaab Kitab</title>
+<meta name="description" content="Calculate profit, margin and markup from cost and selling price. See which ratio is undefined when its denominator is zero.">
 <link rel="canonical" href="https://hisaabkitab.net/profit-margin-calculator.html">
-<meta property="og:title" content="Profit Margin Calculator — Hisaab Kitab">
-<meta property="og:description" content="Calculate profit, margin %, and markup % from cost and selling price.">
+<meta property="og:title" content="Profit Margin and Markup Calculator for Pricing">
+<meta property="og:description" content="Calculate profit, margin and markup from cost and selling price. See which ratio is undefined when its denominator is zero.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hisaabkitab.net/profit-margin-calculator.html">
-<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1SSYQEN5KC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1SSYQEN5KC');
-</script>
+<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
   :root{
     --ink:#1A1400; --sun:#FFC93C; --coral:#D42F57; --mint:#3DDC97;
     --paper:#FFF4D6; --cloud:#FFFFFF; --ink-soft:#6B6248;
@@ -86,12 +78,30 @@
     .card{ padding:20px 18px; }
   }
 </style>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/calculators.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/calculator-measurement.js"></script>
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="/"><span class="mark">₨</span><span class="name">Hisaab Kitab</span></a>
-    <nav class="site-nav"><a href="/">Calculators</a><a href="/#guides-section">Guides</a><a href="about.html">About</a></nav>
-  </header>
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" tabindex="-1" class="hk-calc-page">
 
   <div class="pagehead">
     <h1>Profit margin calculator</h1>
@@ -99,7 +109,7 @@
     <p class="updated">Last updated: September 2026</p>
   </div>
 
-  <div class="toolbox">
+  <div class="toolbox hk-calc-scope">
     <div class="currency-picker">
       <label for="global-currency">Currency</label>
       <select id="global-currency">
@@ -114,22 +124,24 @@
       </select>
     </div>
     <div class="card">
+      <div class="hk-calc-pair">
       <form id="form-margin">
         <div class="field-row">
           <label for="p-cost">Cost price</label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="p-cost" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="p-cost" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
           <label for="p-sell">Selling price</label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="p-sell" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="p-sell" placeholder="0" min="0"></div>
         </div>
       </form>
       <div class="result show">
-        <div class="result-main"><span class="label">Profit per unit</span><span class="amount num" id="p-profit">Rs 0</span></div>
+        <div class="result-main"><span class="label">Profit per unit</span><span class="amount num" id="p-profit">—</span></div>
         <table class="breakdown">
-          <tr><td>Profit margin</td><td class="num" id="p-margin">0%</td></tr>
-          <tr><td>Markup</td><td class="num" id="p-markup">0%</td></tr>
+          <tr><td>Profit margin</td><td class="num" id="p-margin">—</td></tr>
+          <tr><td>Markup</td><td class="num" id="p-markup">—</td></tr>
         </table>
+      </div>
       </div>
       <p class="note">Margin is profit as a percentage of selling price. Markup is profit as a percentage of cost price — the two are different and often confused.</p>
     </div>
@@ -171,10 +183,30 @@
     </div>
   </div>
 
-  <footer>
-    Hisaab Kitab · <a href="/">All calculators</a> · <a href="about.html">About</a>
-  </footer>
+  <section class="hk-reading hk-foundation" aria-labelledby="worked-example">
+  <div class="hk-reading-paper">
+    <h2 id="worked-example">Worked example</h2>
+    <p>On a product that costs PKR 80 and sells for PKR 100, profit is PKR 20. Margin is 20% of the selling price, while markup is 25% of cost.</p>
+    <p>Use positive denominators for the corresponding ratio. A negative profit is a loss.</p>
+    <ul><li><a href="/guides/profit-margin-vs-markup/">Margin versus markup guide</a></li><li><a href="/break-even-calculator.html">Break-even calculator</a></li></ul>
+  </div>
+</section>
+</main>
+  <footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html" aria-current="page">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
 
+<script src="/assets/js/financial-formulas.js"></script>
+<script src="/assets/js/financial-inputs.js"></script>
 <script>
   let currencySymbol = 'Rs';
   document.getElementById('global-currency').addEventListener('change', (e)=>{
@@ -183,14 +215,17 @@
     calcMargin();
   });
   function calcMargin(){
-    const cost = +document.getElementById('p-cost').value || 0;
-    const sell = +document.getElementById('p-sell').value || 0;
+    const entries = HKInputs.read([["p-cost","cost price"],["p-sell","selling price"]]);
+    if(!entries){ HKInputs.invalidate(null, ["p-profit","p-margin","p-markup"], "margin"); return; }
+    const [cost, sell] = entries;
     const profit = sell - cost;
-    const margin = sell > 0 ? (profit/sell)*100 : 0;
-    const markup = cost > 0 ? (profit/cost)*100 : 0;
+    const margin = sell === 0 ? null : (profit/sell)*100;
+    const markup = cost === 0 ? null : (profit/cost)*100;
+    if(!HKInputs.finite([profit, margin ?? 0, markup ?? 0], "p-cost", null, ["p-profit","p-margin","p-markup"], "margin")) return;
     document.getElementById('p-profit').textContent = currencySymbol + ' ' + Math.round(profit).toLocaleString('en-US');
-    document.getElementById('p-margin').textContent = margin.toFixed(1) + '%';
-    document.getElementById('p-markup').textContent = markup.toFixed(1) + '%';
+    document.getElementById('p-margin').textContent = margin === null ? 'Unavailable' : margin.toFixed(1) + '%';
+    document.getElementById('p-markup').textContent = markup === null ? 'Unavailable' : markup.toFixed(1) + '%';
+    window.hkCalculatorMeasurement?.render("margin", true);
   }
   ['p-cost','p-sell'].forEach(id=>document.getElementById(id).addEventListener('input',calcMargin));
 </script>

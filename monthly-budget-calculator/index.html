@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-PK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monthly budget calculator | Hisaab Kitab</title>
+  <meta name="description" content="Add monthly essentials, discretionary spending and savings allocations to see your remaining balance or deficit in PKR.">
+  <link rel="canonical" href="https://hisaabkitab.net/monthly-budget-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Monthly budget calculator | Hisaab Kitab">
+  <meta property="og:description" content="Add monthly essentials, discretionary spending and savings allocations to see your remaining balance or deficit in PKR.">
+  <meta property="og:url" content="https://hisaabkitab.net/monthly-budget-calculator/">
+  <meta property="og:image" content="https://hisaabkitab.net/assets/brand/apple-touch-icon.png">
+  <meta property="og:image:alt" content="Hisaab Kitab Ledger Fold mark">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <link rel="stylesheet" href="/assets/css/expansion-calculators.css">
+  <script src="/assets/js/financial-formulas.js" defer></script>
+  <script src="/assets/js/expansion-calculators.js" defer></script>
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/expansion-measurement.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hisaabkitab.net/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://hisaabkitab.net/calculators/"},{"@type":"ListItem","position":3,"name":"Monthly budget calculator","item":"https://hisaabkitab.net/monthly-budget-calculator/"}]}</script>
+</head>
+<body class="hk-directory-body">
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" class="hk-directory hk-expansion hk-foundation" tabindex="-1">
+    <div class="hk-directory-intro">
+      <div class="hk-container">
+        <nav class="hk-expansion-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/calculators/">Calculators</a></li><li aria-current="page">Monthly budget calculator</li></ol></nav>
+        <h1>Monthly budget calculator</h1>
+        <p>Add monthly essentials, discretionary spending and savings allocations to see your remaining balance or deficit in PKR.</p>
+      </div>
+    </div>
+    <div class="hk-container">
+      <noscript><p>This calculator requires JavaScript. You can use the worked example and method below.</p></noscript>
+      <div class="hk-expansion-workspace">
+        <form class="hk-expansion-panel" data-calculator-form="monthly-budget" novalidate hidden>
+          <h2>Enter your figures</h2>
+          <p>Enter the amount available to spend or save each month after withholding. Leave an unused category blank or enter zero.</p>
+          <div class="hk-expansion-fields">
+            <div><label for="input-income">Monthly income available (PKR)</label><input id="input-income" data-field="income" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-income-error" required><div class="hk-expansion-error" id="input-income-error"></div></div>
+            <div><label for="input-essential">Essential expenses (PKR)</label><input id="input-essential" data-field="essential" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-essential-error"><div class="hk-expansion-error" id="input-essential-error"></div></div>
+            <div><label for="input-discretionary">Discretionary expenses (PKR)</label><input id="input-discretionary" data-field="discretionary" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-discretionary-error"><div class="hk-expansion-error" id="input-discretionary-error"></div></div>
+            <div><label for="input-saving">Savings allocation (PKR)</label><input id="input-saving" data-field="saving" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-saving-error"><div class="hk-expansion-error" id="input-saving-error"></div></div>
+          </div>
+          <div class="hk-expansion-actions">
+            <button class="hk-button" type="submit">Calculate</button>
+            <button class="hk-button hk-button--secondary" type="reset">Reset</button>
+          </div>
+          <p class="hk-expansion-summary" id="expansion-message" role="status"></p>
+        </form>
+        <section class="hk-expansion-panel hk-expansion-results" data-calculator-results aria-labelledby="expansion-result-title" hidden>
+          <h2 id="expansion-result-title">Results</h2>
+          <dl>
+            <dt>Remaining balance or deficit</dt><dd data-result="balance" data-unit="money"></dd>
+            <dt>Total expenses before savings</dt><dd data-result="expenses" data-unit="money"></dd>
+            <dt>Expenses and savings allocated</dt><dd data-result="allocated" data-unit="money"></dd>
+            <dt>Savings share of income</dt><dd data-result="savingsRate" data-unit="percent"></dd>
+          </dl>
+        </section>
+      </div>
+      <div class="hk-expansion-copy">
+        <section><h2>Worked example</h2><p>With PKR 90,000 available, PKR 55,000 of essential expenses, PKR 15,000 of discretionary spending and PKR 10,000 for savings, the balance is PKR 10,000 and the savings share is about 11.11%. A negative balance represents a shortfall.</p></section>
+        <section><h2>How the calculation works</h2><p>Add essential and discretionary expenses, then add the planned savings allocation to find the total allocated. Subtract it from available income. The savings percentage divides the savings allocation by available income. At zero income, that share is undefined.</p></section>
+        <section><h2>Assumptions and limitations</h2><p>Use typical monthly figures, and spread occasional costs across the months they cover where helpful. This calculator does not prescribe a budgeting rule. Amounts are processed in the browser and are excluded from analytics.</p></section>
+        <section><h2>Related tools and guides</h2><ul class="hk-expansion-related"><li><a href="/savings-goal-calculator/">Savings goal calculator</a></li><li><a href="/guides/monthly-budget/">How to prepare a monthly budget</a></li></ul></section>
+      </div>
+    </div>
+  </main>
+<footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

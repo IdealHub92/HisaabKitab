@@ -1,0 +1,165 @@
+.hk-expansion .hk-directory-intro {
+  padding-block: var(--hk-space-5);
+}
+
+.hk-expansion-breadcrumbs ol,
+.hk-expansion-related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--hk-space-2) var(--hk-space-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hk-expansion-breadcrumbs {
+  margin-bottom: var(--hk-space-4);
+}
+
+.hk-expansion-breadcrumbs li + li::before {
+  content: "›";
+  margin-inline-end: var(--hk-space-2);
+}
+
+.hk-expansion .hk-directory-intro h1 {
+  font: 750 var(--hk-type-heading) / 1.15 var(--hk-font-ui);
+}
+
+.hk-expansion-workspace {
+  display: grid;
+  gap: var(--hk-space-4);
+  align-items: start;
+  margin-block: var(--hk-space-6);
+}
+
+.hk-expansion-panel {
+  min-inline-size: 0;
+  padding: var(--hk-space-5);
+  border: 1px solid var(--hk-rule);
+  border-radius: var(--hk-radius-panel);
+  background: var(--hk-white);
+}
+
+.hk-expansion-panel[hidden] {
+  display: none;
+}
+
+.hk-expansion-panel h2 {
+  margin: 0 0 var(--hk-space-4);
+  font-size: 1.35rem;
+}
+
+.hk-expansion-fields {
+  display: grid;
+  gap: var(--hk-space-3) var(--hk-space-4);
+}
+
+.hk-expansion-fields label {
+  display: block;
+  font-weight: 650;
+  margin-bottom: var(--hk-space-1);
+}
+
+.hk-expansion-fields :is(input, select) {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--hk-touch-min);
+  padding: var(--hk-space-2);
+  font: inherit;
+  color: var(--hk-navy);
+  border: 1px solid var(--hk-field-border);
+  border-radius: var(--hk-radius-control);
+  background: var(--hk-field-surface);
+}
+
+.hk-expansion-fields [aria-invalid="true"] {
+  border-color: var(--hk-error);
+}
+
+.hk-expansion-error {
+  color: var(--hk-error);
+  font-size: var(--hk-type-small);
+}
+
+.hk-expansion :is(input, select, button, a):focus-visible {
+  outline: 3px solid var(--hk-focus);
+  outline-offset: 3px;
+}
+
+.hk-expansion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--hk-space-2);
+  margin-block-start: var(--hk-space-5);
+}
+
+.hk-expansion-summary {
+  margin: 0;
+}
+
+.hk-expansion-summary:not(:empty) {
+  margin-block: var(--hk-space-2);
+}
+
+.hk-expansion-results dl {
+  margin: 0;
+}
+
+.hk-expansion-results dt {
+  color: var(--hk-slate);
+  font-weight: 600;
+}
+
+.hk-expansion-results dd {
+  margin: 0 0 var(--hk-space-3);
+  font-size: 1.25rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.hk-expansion-results dd:first-of-type {
+  color: var(--hk-emerald);
+  font-size: clamp(1.45rem, 3vw, 2.15rem);
+}
+
+.hk-expansion-copy {
+  max-inline-size: 76ch;
+  padding-block-end: var(--hk-space-8);
+}
+
+.hk-expansion-copy table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.hk-expansion-copy th,
+.hk-expansion-copy td {
+  padding: var(--hk-space-2);
+  border-bottom: 1px solid var(--hk-rule);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.hk-expansion-copy th {
+  background: var(--hk-wash);
+}
+
+@media (min-width: 768px) {
+  .hk-expansion-workspace {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+
+  .hk-expansion-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Reserve the interactive form before its controller is ready. */
+@media (scripting: enabled) {
+  .hk-expansion-panel[data-calculator-form][hidden] {
+    display: block;
+    visibility: hidden;
+  }
+}

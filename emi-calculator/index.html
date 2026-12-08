@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-PK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loan EMI calculator for Pakistan | Hisaab Kitab</title>
+  <meta name="description" content="Estimate a fixed-rate monthly loan installment, interest and total repayment in PKR over a term in months.">
+  <link rel="canonical" href="https://hisaabkitab.net/emi-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Loan EMI calculator for Pakistan | Hisaab Kitab">
+  <meta property="og:description" content="Estimate a fixed-rate monthly loan installment, interest and total repayment in PKR over a term in months.">
+  <meta property="og:url" content="https://hisaabkitab.net/emi-calculator/">
+  <meta property="og:image" content="https://hisaabkitab.net/assets/brand/apple-touch-icon.png">
+  <meta property="og:image:alt" content="Hisaab Kitab Ledger Fold mark">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <link rel="stylesheet" href="/assets/css/expansion-calculators.css">
+  <script src="/assets/js/financial-formulas.js" defer></script>
+  <script src="/assets/js/expansion-calculators.js" defer></script>
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/expansion-measurement.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hisaabkitab.net/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://hisaabkitab.net/calculators/"},{"@type":"ListItem","position":3,"name":"Loan EMI calculator for Pakistan","item":"https://hisaabkitab.net/emi-calculator/"}]}</script>
+</head>
+<body class="hk-directory-body">
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" class="hk-directory hk-expansion hk-foundation" tabindex="-1">
+    <div class="hk-directory-intro">
+      <div class="hk-container">
+        <nav class="hk-expansion-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/calculators/">Calculators</a></li><li aria-current="page">Loan EMI calculator for Pakistan</li></ol></nav>
+        <h1>Loan EMI calculator for Pakistan</h1>
+        <p>Estimate a fixed-rate monthly loan installment, interest and total repayment in PKR over a term in months.</p>
+      </div>
+    </div>
+    <div class="hk-container">
+      <noscript><p>This calculator requires JavaScript. You can use the worked example and method below.</p></noscript>
+      <div class="hk-expansion-workspace">
+        <form class="hk-expansion-panel" data-calculator-form="emi" novalidate hidden>
+          <h2>Enter your figures</h2>
+          <p>Leave annual interest blank to model a zero-interest loan.</p>
+          <div class="hk-expansion-fields">
+            <div><label for="input-principal">Loan principal (PKR)</label><input id="input-principal" data-field="principal" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-principal-error" required><div class="hk-expansion-error" id="input-principal-error"></div></div>
+            <div><label for="input-rate">Annual interest rate (%)</label><input id="input-rate" data-field="rate" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-rate-error"><div class="hk-expansion-error" id="input-rate-error"></div></div>
+            <div><label for="input-months">Loan term (months)</label><input id="input-months" data-field="months" type="number" inputmode="numeric" min="1" step="1" aria-describedby="input-months-error" required><div class="hk-expansion-error" id="input-months-error"></div></div>
+          </div>
+          <div class="hk-expansion-actions">
+            <button class="hk-button" type="submit">Calculate</button>
+            <button class="hk-button hk-button--secondary" type="reset">Reset</button>
+          </div>
+          <p class="hk-expansion-summary" id="expansion-message" role="status"></p>
+        </form>
+        <section class="hk-expansion-panel hk-expansion-results" data-calculator-results aria-labelledby="expansion-result-title" hidden>
+          <h2 id="expansion-result-title">Results</h2>
+          <dl>
+            <dt>Monthly installment</dt><dd data-result="installment" data-unit="money"></dd>
+            <dt>Total interest</dt><dd data-result="interest" data-unit="money"></dd>
+            <dt>Total repayment</dt><dd data-result="total" data-unit="money"></dd>
+            <dt>Loan principal</dt><dd data-result="principal" data-unit="money"></dd>
+          </dl>
+        </section>
+      </div>
+      <div class="hk-expansion-copy">
+        <section><h2>Worked example</h2><p>PKR 120,000 over 12 months at 0% gives PKR 10,000 per month. Total repayment is PKR 120,000 and total interest is zero.</p></section>
+        <section><h2>How the calculation works</h2><p>Divide the annual percentage rate by 100 and then by 12 to obtain the monthly decimal rate. For a nonzero rate r over n months, payment is principal × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1). At zero interest, divide the principal by the number of months. Total interest is total repayment less principal.</p></section>
+        <section><h2>Assumptions and limitations</h2><p>This illustration assumes fixed-rate amortization with equal end-of-month payments over the entered loan duration. It excludes lender fees, insurance, taxes and any repricing. An actual lender offer can differ. For the method, see the <a href="https://www.consumerfinance.gov/ask-cfpb/how-do-mortgage-lenders-calculate-monthly-payments-en-1965/">CFPB explanation of fixed-rate payments</a>.</p></section>
+        <section><h2>Related tools and guides</h2><ul class="hk-expansion-related"><li><a href="/car-loan-calculator.html">Car loan calculator</a></li><li><a href="/home-loan-calculator.html">Home loan calculator</a></li><li><a href="/guides/emi-total-repayment/">Understanding EMI and total repayment</a></li></ul></section>
+      </div>
+    </div>
+  </main>
+<footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

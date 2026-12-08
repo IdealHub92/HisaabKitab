@@ -3,23 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Percentage Calculator — Find %, Increase &amp; Decrease | Hisaab Kitab</title>
-<meta name="description" content="Free percentage calculator: find what percent one number is of another, calculate percentage increase or decrease, and add or subtract a percentage.">
+<title>Percentage Calculator for Change, Share and Adjustment | Hisaab Kitab</title>
+<meta name="description" content="Find what percent one value is of another, calculate percentage change, or apply a signed percentage adjustment.">
 <link rel="canonical" href="https://hisaabkitab.net/percentage-calculator.html">
-<meta property="og:title" content="Percentage Calculator — Hisaab Kitab">
-<meta property="og:description" content="Find a percentage, calculate % increase/decrease, or add/subtract a percentage.">
+<meta property="og:title" content="Percentage Calculator for Change, Share and Adjustment">
+<meta property="og:description" content="Find what percent one value is of another, calculate percentage change, or apply a signed percentage adjustment.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hisaabkitab.net/percentage-calculator.html">
-<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1SSYQEN5KC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1SSYQEN5KC');
-</script>
+<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
   :root{
     --ink:#1A1400; --sun:#FFC93C; --coral:#D42F57; --mint:#3DDC97;
     --paper:#FFF4D6; --cloud:#FFFFFF; --ink-soft:#6B6248;
@@ -80,12 +72,30 @@
     .card{ padding:20px 18px; }
   }
 </style>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/calculators.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/calculator-measurement.js"></script>
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="/"><span class="mark">₨</span><span class="name">Hisaab Kitab</span></a>
-    <nav class="site-nav"><a href="/">Calculators</a><a href="/#guides-section">Guides</a><a href="about.html">About</a></nav>
-  </header>
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" tabindex="-1" class="hk-calc-page">
 
   <div class="pagehead">
     <h1>Percentage calculator</h1>
@@ -93,58 +103,64 @@
     <p class="updated">Last updated: September 2026</p>
   </div>
 
-  <div class="toolbox">
-    <div class="pill-tabs" role="tablist">
+  <div class="toolbox hk-calc-scope">
+    <div class="pill-tabs" role="tablist" aria-label="Percentage mode">
       <button class="pill-tab" role="tab" aria-selected="true" data-tab="find">What % is X of Y</button>
       <button class="pill-tab" role="tab" aria-selected="false" data-tab="change">% increase / decrease</button>
       <button class="pill-tab" role="tab" aria-selected="false" data-tab="apply">Add / subtract %</button>
     </div>
 
     <div class="card" id="page-find">
+      <div class="hk-calc-pair">
       <form id="form-find">
         <div class="field-row">
           <label for="f-x">This number</label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="f-x" placeholder="0"></div>
+          <div class="field-box"><input type="number" step="any" inputmode="decimal" id="f-x" placeholder="0"></div>
         </div>
         <div class="field-row">
           <label for="f-y">Is what percent of this number</label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="f-y" placeholder="0"></div>
+          <div class="field-box"><input type="number" step="any" inputmode="decimal" id="f-y" placeholder="0"></div>
         </div>
       </form>
       <div class="result">
-        <div class="result-main"><span class="label">Result</span><span class="amount num" id="f-result">0%</span></div>
+        <div class="result-main"><span class="label">Result</span><span class="amount num" id="f-result">—</span></div>
+      </div>
       </div>
     </div>
 
     <div class="card" id="page-change" style="display:none">
+      <div class="hk-calc-pair">
       <form id="form-change">
         <div class="field-row">
           <label for="c-from">Original value</label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="c-from" placeholder="0"></div>
+          <div class="field-box"><input type="number" step="any" inputmode="decimal" id="c-from" placeholder="0"></div>
         </div>
         <div class="field-row">
           <label for="c-to">New value</label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="c-to" placeholder="0"></div>
+          <div class="field-box"><input type="number" step="any" inputmode="decimal" id="c-to" placeholder="0"></div>
         </div>
       </form>
       <div class="result">
-        <div class="result-main"><span class="label" id="c-label">Change</span><span class="amount num" id="c-result">0%</span></div>
+        <div class="result-main"><span class="label" id="c-label">Change</span><span class="amount num" id="c-result">—</span></div>
+      </div>
       </div>
     </div>
 
     <div class="card" id="page-apply" style="display:none">
+      <div class="hk-calc-pair">
       <form id="form-apply">
         <div class="field-row">
           <label for="a-num">Starting number</label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="a-num" placeholder="0"></div>
+          <div class="field-box"><input type="number" step="any" inputmode="decimal" id="a-num" placeholder="0"></div>
         </div>
         <div class="field-row">
           <label for="a-pct">Percent to add or subtract<span style="display:block;font-size:12px;font-weight:400;color:var(--ink-soft);">Use a negative number to subtract</span></label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="a-pct" placeholder="0"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
+          <div class="field-box"><input type="number" step="any" inputmode="decimal" id="a-pct" placeholder="0"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
       </form>
       <div class="result">
-        <div class="result-main"><span class="label">Result</span><span class="amount num" id="a-result">0</span></div>
+        <div class="result-main"><span class="label">Result</span><span class="amount num" id="a-result">—</span></div>
+      </div>
       </div>
     </div>
   </div>
@@ -183,10 +199,30 @@
     </div>
   </div>
 
-  <footer>
-    Hisaab Kitab · <a href="/">All calculators</a> · <a href="about.html">About</a>
-  </footer>
+  <section class="hk-reading hk-foundation" aria-labelledby="worked-example">
+  <div class="hk-reading-paper">
+    <h2 id="worked-example">Worked example</h2>
+    <p>A rise from 80 to 100 is an increase of 25% because the difference of 20 is divided by the starting value of 80. A drop from 100 to 80 uses the starting value of 100 and is 20%.</p>
+    <p>A zero comparison base makes a ratio undefined. For a negative starting value, use the movement in original units.</p>
+    <ul><li><a href="/guides/discounts-and-percentage-changes/">Discount and percentage guide</a></li><li><a href="/discount-calculator.html">Discount calculator</a></li></ul>
+  </div>
+</section>
+</main>
+  <footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html" aria-current="page">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
 
+<script src="/assets/js/financial-formulas.js"></script>
+<script src="/assets/js/financial-inputs.js"></script>
 <script>
   const tabs = document.querySelectorAll('.pill-tab');
   const pages = { find:'page-find', change:'page-change', apply:'page-apply' };
@@ -200,23 +236,54 @@
   });
 
   function calcFind(){
-    const x = +document.getElementById('f-x').value || 0;
-    const y = +document.getElementById('f-y').value || 0;
-    const result = y !== 0 ? (x/y*100) : 0;
-    document.getElementById('f-result').textContent = result.toLocaleString('en-PK',{maximumFractionDigits:2}) + '%';
+    const entries = HKInputs.read([["f-x","numerator",{"min":-Infinity}],["f-y","denominator",{"min":-Infinity}]]);
+    if(!entries){ HKInputs.invalidate(null, ["f-result"], "percentage", "find"); return; }
+    const [x, y] = entries;
+    if (y === 0) {
+      HKInputs.fieldError('f-y', 'A percentage is undefined for a zero denominator.');
+      HKInputs.invalidate(null, ["f-result"], "percentage", "find");
+      return;
+    }
+    const result = x / y * 100;
+    if(!HKInputs.finite([result], "f-x", null, ["f-result"], "percentage", "find")) return;
+    document.getElementById('f-result').textContent = result.toLocaleString('en-PK', {maximumFractionDigits:2}) + '%';
+    window.hkCalculatorMeasurement?.render("percentage", true, "find");
   }
   function calcChange(){
-    const from = +document.getElementById('c-from').value || 0;
-    const to = +document.getElementById('c-to').value || 0;
-    const change = from !== 0 ? ((to-from)/from*100) : 0;
-    document.getElementById('c-label').textContent = change >= 0 ? 'Percentage increase' : 'Percentage decrease';
-    document.getElementById('c-result').textContent = Math.abs(change).toLocaleString('en-PK',{maximumFractionDigits:2}) + '%';
+    const label = document.getElementById('c-label');
+    label.textContent = 'Change';
+    const entries = HKInputs.read([["c-from","starting value",{"min":-Infinity}],["c-to","ending value",{"min":-Infinity}]]);
+    if(!entries){ HKInputs.invalidate(null, ["c-result"], "percentage", "change"); return; }
+    const [from, to] = entries;
+    if (from === 0) {
+      HKInputs.fieldError('c-from', 'Percentage change is undefined for a zero starting value.');
+      HKInputs.invalidate(null, ["c-result"], "percentage", "change");
+      return;
+    }
+    const movement = to - from;
+    const change = movement / from * 100;
+    if(!HKInputs.finite([movement], "c-from", null, ["c-result"], "percentage", "change")) return;
+    if (from < 0) {
+      const direction = movement > 0 ? 'Increase' : movement < 0 ? 'Decrease' : 'No change';
+      label.textContent = direction + ' in original units (percentage unavailable)';
+      document.getElementById('c-result').textContent = Math.abs(movement).toLocaleString('en-PK', {maximumFractionDigits:2});
+
+      window.hkCalculatorMeasurement?.render('percentage', true, 'change');
+      return;
+    }
+    if(!HKInputs.finite([change], "c-from", null, ["c-result"], "percentage", "change")) return;
+    label.textContent = change >= 0 ? 'Percentage increase' : 'Percentage decrease';
+    document.getElementById('c-result').textContent = Math.abs(change).toLocaleString('en-PK', {maximumFractionDigits:2}) + '%';
+    window.hkCalculatorMeasurement?.render("percentage", true, "change");
   }
   function calcApply(){
-    const num = +document.getElementById('a-num').value || 0;
-    const pct = +document.getElementById('a-pct').value || 0;
+    const entries = HKInputs.read([["a-num","starting amount",{"min":-Infinity}],["a-pct","percentage adjustment",{"min":-Infinity}]]);
+    if(!entries){ HKInputs.invalidate(null, ["a-result"], "percentage", "apply"); return; }
+    const [num, pct] = entries;
     const result = num + (num * pct/100);
-    document.getElementById('a-result').textContent = result.toLocaleString('en-PK',{maximumFractionDigits:2});
+    if(!HKInputs.finite([result], "a-num", null, ["a-result"], "percentage", "apply")) return;
+    document.getElementById('a-result').textContent = result.toLocaleString('en-PK', {maximumFractionDigits:2});
+    window.hkCalculatorMeasurement?.render("percentage", true, "apply");
   }
   ['f-x','f-y'].forEach(id=>document.getElementById(id).addEventListener('input',calcFind));
   ['c-from','c-to'].forEach(id=>document.getElementById(id).addEventListener('input',calcChange));
