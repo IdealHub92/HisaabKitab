@@ -1,0 +1,546 @@
+.hk-foundation {
+  color: var(--hk-navy);
+  background: var(--hk-mist);
+  font: var(--hk-type-body) / var(--hk-line-body) var(--hk-font-ui);
+}
+
+.hk-foundation,
+.hk-foundation *,
+.hk-foundation *::before,
+.hk-foundation *::after {
+  box-sizing: border-box;
+}
+
+.hk-container {
+  inline-size: min(var(--hk-container-max), calc(100% - 2 * var(--hk-gutter)));
+  margin-inline: auto;
+}
+
+.hk-hero-title,
+.hk-heading {
+  margin-block: 0 0.55em;
+  font-weight: 740;
+}
+
+.hk-hero-title {
+  font-size: var(--hk-type-hero);
+  line-height: 0.99;
+  letter-spacing: -0.048em;
+}
+
+.hk-heading {
+  font-size: var(--hk-type-heading);
+  line-height: 1.15;
+  letter-spacing: -0.032em;
+}
+
+.hk-editorial {
+  max-inline-size: 720px;
+  font: var(--hk-type-article) / var(--hk-line-article) var(--hk-font-editorial);
+}
+
+.hk-muted,
+.hk-help {
+  color: var(--hk-slate);
+}
+
+.hk-help {
+  font-size: var(--hk-type-small);
+}
+
+.hk-numeric,
+.hk-amount,
+.hk-table {
+  font-variant-numeric: tabular-nums;
+}
+
+.hk-grid,
+.hk-workbench,
+.hk-filter-grid,
+.hk-editorial-grid,
+.hk-footer-grid {
+  display: grid;
+  gap: var(--hk-space-4);
+}
+
+.hk-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--hk-space-3);
+}
+
+.hk-workbench,
+.hk-filter-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.hk-editorial-grid {
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+}
+
+.hk-footer-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.hk-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--hk-space-2);
+}
+
+.hk-foundation :focus-visible {
+  outline: 3px solid var(--hk-focus);
+  outline-offset: 3px;
+}
+
+.hk-result :focus-visible {
+  outline-color: var(--hk-chart-principal);
+}
+
+.hk-visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.hk-button,
+.hk-input,
+.hk-select {
+  min-block-size: var(--hk-touch-min);
+  border-radius: var(--hk-radius-control);
+  font: inherit;
+}
+
+.hk-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--hk-space-2) 15px;
+  border: 1px solid var(--hk-emerald);
+  color: var(--hk-white);
+  background: var(--hk-emerald);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hk-button--secondary {
+  color: var(--hk-emerald);
+  background: var(--hk-white);
+}
+
+.hk-button:hover {
+  background: var(--hk-action-hover);
+}
+
+.hk-button--secondary:hover {
+  background: var(--hk-selected);
+}
+
+.hk-button:disabled {
+  border-color: var(--hk-rule);
+  color: var(--hk-slate);
+  background: var(--hk-disabled);
+  cursor: default;
+}
+
+.hk-label {
+  display: block;
+  margin-block-end: 5px;
+  font-weight: 700;
+}
+
+.hk-input,
+.hk-select {
+  inline-size: 100%;
+  min-inline-size: 0;
+  padding: 9px 11px;
+  border: 1px solid var(--hk-field-border);
+  color: var(--hk-navy);
+  background: var(--hk-field-surface);
+}
+
+.hk-input::placeholder {
+  color: var(--hk-slate);
+  opacity: 1;
+}
+
+:is(.hk-input, .hk-select)[aria-invalid="true"] {
+  border: 2px solid var(--hk-error);
+}
+
+.hk-card,
+.hk-panel {
+  min-inline-size: 0;
+  border: 1px solid var(--hk-rule);
+  background: var(--hk-white);
+}
+
+.hk-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px 11px;
+  min-block-size: 76px;
+  padding: 13px 15px;
+  border-radius: var(--hk-radius-card);
+  color: var(--hk-navy);
+  text-decoration: none;
+}
+
+a.hk-card:hover {
+  border-color: var(--hk-emerald);
+  background: var(--hk-selected);
+  box-shadow: var(--hk-shadow-hover);
+}
+
+.hk-card--popular {
+  min-block-size: 99px;
+  padding-block: 18px;
+  border-block-start: 2px solid #72ae94;
+}
+
+.hk-card-icon {
+  display: grid;
+  inline-size: 36px;
+  block-size: 36px;
+  place-items: center;
+  border-radius: 6px;
+  color: var(--hk-emerald);
+  background: var(--hk-wash);
+}
+
+.hk-card-title,
+.hk-card-description {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.hk-card-title {
+  font-weight: 740;
+}
+
+.hk-card-description {
+  color: var(--hk-slate);
+  font-size: var(--hk-type-small);
+  line-height: 1.35;
+}
+
+.hk-panel {
+  padding: var(--hk-space-5);
+  border-radius: var(--hk-radius-panel);
+}
+
+.hk-search {
+  border-color: var(--hk-edge);
+  border-block-start: 4px solid var(--hk-emerald);
+  box-shadow: var(--hk-shadow-search);
+}
+
+.hk-result {
+  min-block-size: 231px;
+  padding: 23px;
+  border-color: var(--hk-navy);
+  color: var(--hk-white);
+  background: var(--hk-navy);
+  box-shadow: var(--hk-shadow-result);
+}
+
+.hk-result .hk-help {
+  color: var(--hk-inverse-muted);
+}
+
+.hk-amount {
+  margin-block: 15px 8px;
+  font-size: var(--hk-type-amount);
+  font-weight: 750;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.hk-error {
+  color: var(--hk-error);
+}
+
+.hk-notice {
+  padding: var(--hk-space-2) var(--hk-space-3);
+  border-inline-start: 3px solid currentColor;
+}
+
+.hk-notice--warning {
+  color: var(--hk-warning);
+  background: var(--hk-warning-surface);
+}
+
+.hk-notice--empty {
+  color: var(--hk-slate);
+  background: var(--hk-mist);
+}
+
+.hk-table-region {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+
+.hk-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+}
+
+.hk-table caption,
+.hk-table th {
+  text-align: start;
+  font-weight: 700;
+}
+
+.hk-table th,
+.hk-table td {
+  padding: var(--hk-space-2);
+  border-block-end: 1px solid var(--hk-rule);
+  overflow-wrap: anywhere;
+}
+
+.hk-chart {
+  display: flex;
+  block-size: 13px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--hk-teal);
+}
+
+.hk-chart-principal {
+  inline-size: var(--hk-principal-share, 0%);
+  background: var(--hk-chart-principal);
+}
+
+@media (max-width: 1000px) {
+  .hk-footer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .hk-container {
+    inline-size: calc(100% - 2 * var(--hk-mobile-gutter));
+  }
+
+  .hk-hero-title {
+    font-size: clamp(1.95rem, 7.8vw, 2.65rem);
+  }
+
+  .hk-grid,
+  .hk-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--hk-space-2);
+  }
+
+  .hk-workbench,
+  .hk-editorial-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hk-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 5px;
+    padding: 10px;
+  }
+
+  .hk-card-copy {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .hk-card-icon {
+    inline-size: 27px;
+    block-size: 27px;
+  }
+
+  .hk-card--popular {
+    min-block-size: 104px;
+    padding: 9px;
+  }
+
+  .hk-panel {
+    padding: 15px;
+  }
+
+  .hk-result {
+    min-block-size: 180px;
+    padding: 17px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hk-filter-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hk-foundation,
+  .hk-foundation * {
+    scroll-behavior: auto;
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Shared shell. Legacy page and calculator styles remain outside this scope. */
+.hk-shell-header {
+  background: var(--hk-white);
+  border-block-end: 1px solid var(--hk-rule);
+}
+
+.hk-shell-header .hk-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--hk-space-2) var(--hk-space-4);
+  min-block-size: 76px;
+  padding-block: var(--hk-space-2);
+}
+
+.hk-shell .hk-brand {
+  display: inline-flex;
+  align-items: center;
+  max-inline-size: 100%;
+  min-block-size: var(--hk-touch-min);
+}
+
+.hk-shell .hk-brand img {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+.hk-shell-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--hk-space-1);
+}
+
+.hk-shell [hidden] {
+  display: none;
+}
+
+.hk-shell-nav a,
+.hk-shell-footer a:not(.hk-brand) {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--hk-touch-min);
+  overflow-wrap: anywhere;
+}
+
+.hk-shell-nav a {
+  padding-inline: var(--hk-space-3);
+  border-radius: var(--hk-radius-control);
+  color: var(--hk-navy);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hk-shell-nav a:hover,
+.hk-shell-nav a[aria-current="page"] {
+  background: var(--hk-selected);
+  color: var(--hk-emerald);
+}
+
+.hk-shell-footer {
+  border: 0;
+  padding: var(--hk-space-6) 0 var(--hk-space-4);
+  background: var(--hk-navy);
+  color: var(--hk-white);
+  text-align: start;
+}
+
+.hk-shell-footer .hk-footer-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hk-shell-footer .hk-footer-grid > li {
+  min-inline-size: 0;
+}
+
+.hk-shell-footer h2 {
+  margin: 0 0 var(--hk-space-1);
+  color: var(--hk-white);
+  font: 700 1rem / 1.35 var(--hk-font-ui);
+}
+
+.hk-shell-footer p {
+  margin: var(--hk-space-2) 0;
+  color: var(--hk-inverse-muted);
+  font: inherit;
+}
+
+.hk-shell-footer a:not(.hk-brand) {
+  margin: 0;
+  color: var(--hk-chart-principal);
+  line-height: 1.3;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.hk-shell-footer :focus-visible {
+  outline-color: var(--hk-chart-principal);
+}
+
+.hk-shell-footer .hk-footer-note {
+  margin-block-start: var(--hk-space-4);
+  padding-block-start: var(--hk-space-3);
+  border-block-start: 1px solid var(--hk-slate);
+  font-size: var(--hk-type-small);
+}
+
+.hk-skip-link {
+  position: absolute;
+  inset-block-start: var(--hk-space-2);
+  inset-inline-start: var(--hk-space-3);
+  z-index: 10;
+  padding: var(--hk-space-2) var(--hk-space-3);
+  border-radius: var(--hk-radius-control);
+  color: var(--hk-navy);
+  background: var(--hk-white);
+  font: 700 1rem / 1.55 var(--hk-font-ui);
+}
+
+.hk-skip-link:not(:focus) {
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.hk-skip-link:focus-visible {
+  outline: 3px solid var(--hk-focus);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .hk-shell-header .hk-container {
+    min-block-size: 60px;
+  }
+
+  .hk-shell-header img {
+    inline-size: 170px;
+  }
+
+  .hk-shell-nav {
+    flex: 1 0 100%;
+    flex-direction: column;
+  }
+
+  .hk-shell-footer .hk-footer-brand {
+    grid-column: 1 / -1;
+  }
+}

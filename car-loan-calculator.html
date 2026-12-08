@@ -3,23 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Car Loan Calculator Pakistan — Monthly Installment &amp; Total Cost | Hisaab Kitab</title>
-<meta name="description" content="Estimate your monthly car loan installment, total interest and financing cost in Pakistan using vehicle price, down payment, tenure and markup rate.">
+<title>Car Loan Calculator Pakistan for Monthly Installments | Hisaab Kitab</title>
+<meta name="description" content="Estimate car financing installments, interest and total outlay in Pakistan using price, down payment, rate and term.">
 <link rel="canonical" href="https://hisaabkitab.net/car-loan-calculator.html">
-<meta property="og:title" content="Car Loan Calculator Pakistan — Hisaab Kitab">
-<meta property="og:description" content="Calculate your monthly car loan installment, total interest, and total cost.">
+<meta property="og:title" content="Car Loan Calculator Pakistan for Monthly Installments">
+<meta property="og:description" content="Estimate car financing installments, interest and total outlay in Pakistan using price, down payment, rate and term.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hisaabkitab.net/car-loan-calculator.html">
-<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1SSYQEN5KC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1SSYQEN5KC');
-</script>
+<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
   :root{
     --ink:#1A1400; --sun:#FFC93C; --coral:#D42F57; --mint:#3DDC97;
     --paper:#FFF4D6; --cloud:#FFFFFF; --ink-soft:#6B6248;
@@ -97,12 +89,30 @@
     .card{ padding:20px 18px; }
   }
 </style>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/calculators.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/calculator-measurement.js"></script>
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="/"><span class="mark">₨</span><span class="name">Hisaab Kitab</span></a>
-    <nav class="site-nav"><a href="/">Calculators</a><a href="/#guides-section">Guides</a><a href="about.html">About</a></nav>
-  </header>
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" tabindex="-1" class="hk-calc-page">
 
   <div class="pagehead">
     <h1>Car loan calculator</h1>
@@ -110,7 +120,7 @@
     <p class="updated">Last updated: September 2026</p>
   </div>
 
-  <div class="toolbox">
+  <div class="toolbox hk-calc-scope">
     <div class="currency-picker">
       <label for="global-currency">Currency</label>
       <select id="global-currency">
@@ -125,18 +135,19 @@
       </select>
     </div>
     <div class="card">
+      <div class="hk-calc-pair">
       <form id="form-car">
         <div class="field-row">
           <label for="c-price">Vehicle price<span class="hint">The full on-road price of the car</span></label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="c-price" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="c-price" aria-describedby="c-price-guidance" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
           <label for="c-down">Down payment</label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="c-down" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="c-down" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
           <label for="c-rate">Annual markup / interest rate</label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="c-rate" placeholder="0" min="0" step="0.1"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
+          <div class="field-box"><input type="number" inputmode="decimal" id="c-rate" placeholder="0" min="0" step="any"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
         <div class="field-row">
           <label for="c-years">Loan tenure</label>
@@ -149,6 +160,7 @@
           </div>
         </div>
         <button type="button" class="btn" onclick="calcCar()">Calculate installment</button>
+        <span id="c-price-guidance" role="status" class="hk-help"></span>
       </form>
       <div class="result" id="result-car">
         <div class="result-main"><span class="label">Monthly installment</span><span class="amount num" id="car-amount">Rs 0</span></div>
@@ -160,17 +172,18 @@
           <tr class="total"><td>Total amount payable</td><td class="num" id="car-total">Rs 0</td></tr>
         </table>
       </div>
-      <p class="note">Assumes a standard reducing-balance installment plan with equal monthly payments. Actual bank or dealer offers may add processing fees, insurance, or tracker device costs.</p>
+      </div>
+      <p class="note">This illustration assumes a fixed nominal annual rate, monthly installments paid at month-end, and the selected term. Fees, insurance, taxes and repricing can change lender payments and total outlay.</p>
     </div>
   </div>
 
   <div class="explainer">
     <div class="inner">
       <h2>How car financing works in Pakistan</h2>
-      <p>Most banks and dealers offer car financing on a reducing-balance basis, meaning interest is calculated on the outstanding principal each month, not the original loan amount. Your monthly installment stays fixed for the full tenure, but the portion going toward interest gradually shrinks while the portion going toward principal grows.</p>
+      <p>This illustration calculates interest on the outstanding principal. The monthly installment stays the same under the entered fixed-rate assumptions. At a positive rate, the interest portion generally falls as the outstanding principal decreases. Check the lender’s contract for payment terms and any repricing.</p>
       <ul>
         <li>A larger down payment reduces both your monthly installment and total interest paid.</li>
-        <li>Compare markup rates across a few banks — even a 1-2% difference adds up over a 5-year tenure.</li>
+        <li>Compare the rate, term and total repayment in each lender’s offer.</li>
         <li>Factor in registration, token tax, and insurance separately — these aren't included in the loan amount.</li>
       </ul>
     </div>
@@ -181,15 +194,15 @@
       <h2>Frequently asked questions</h2>
       <div class="faq-item">
         <h3>Does this include processing fees or insurance?</h3>
-        <p>No — this calculates the pure installment based on vehicle price, down payment, rate, and tenure. Banks often add processing fees, tracker device costs, or insurance separately.</p>
+        <p>The estimate covers the installment based on vehicle price, down payment, rate and term. Check the lender’s offer for processing fees, tracker costs and insurance.</p>
       </div>
       <div class="faq-item">
         <h3>Should I choose a shorter or longer tenure?</h3>
-        <p>A shorter tenure means a higher monthly installment but noticeably less total interest paid over the life of the loan. A longer tenure lowers the monthly payment but increases total interest.</p>
+        <p>With the same financed amount and positive fixed rate, a shorter term raises the monthly installment and reduces total interest. Compare both amounts for each term.</p>
       </div>
       <div class="faq-item">
         <h3>Is Islamic car financing calculated the same way?</h3>
-        <p>Islamic financing structures (like Ijarah) are structured differently in principle, but the monthly payment amount is typically comparable to a conventional reducing-balance calculation like this one.</p>
+        <p>This tool illustrates fixed-rate reducing-balance repayment. For Ijarah, check the provider’s contract for its payments, charges and how those amounts may change.</p>
       </div>
     </div>
   </div>
@@ -205,32 +218,53 @@
     </div>
   </div>
 
-  <footer>
-    Estimates only — not professional financial advice.<br>
-    Hisaab Kitab · <a href="/">All calculators</a> · <a href="about.html">About</a>
-  </footer>
+  <section class="hk-reading hk-foundation" aria-labelledby="worked-example">
+  <div class="hk-reading-paper">
+    <h2 id="worked-example">Worked example</h2>
+    <p>In this hypothetical example, a PKR 300,000 down payment (25%) on a PKR 1,200,000 purchase leaves PKR 900,000 financed. At zero interest over 36 months, the installment is PKR 25,000 before lender costs. Check the lender’s actual down-payment and eligibility requirements.</p>
+    <p>Compare total outlay including the down payment. Ask the lender about fees, taxes, insurance and repricing.</p>
+    <ul><li><a href="/guides/emi-total-repayment/">EMI and total repayment guide</a></li><li><a href="/emi-calculator/">EMI calculator</a></li></ul>
+  </div>
+</section>
+</main>
+  <footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html" aria-current="page">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+    <p class="hk-footer-note">Estimates only — not professional financial advice.</p>
+  </div>
+</footer>
 
+<script src="/assets/js/financial-formulas.js"></script>
+<script src="/assets/js/financial-inputs.js"></script>
 <script>
   let currencySymbol = 'Rs';
   function fmt(n){ n = Math.round(n); return currencySymbol + ' ' + n.toLocaleString('en-US'); }
   document.getElementById('global-currency').addEventListener('change', (e)=>{
     currencySymbol = e.target.value;
     document.querySelectorAll('.currency-prefix').forEach(el => el.textContent = currencySymbol);
-    calcCar();
+    calcCar(false);
   });
   function calcCar(){
-    const price = +document.getElementById('c-price').value || 0;
-    const down = +document.getElementById('c-down').value || 0;
-    const annualRate = +document.getElementById('c-rate').value || 0;
-    const years = +document.getElementById('c-years').value || 3;
-    const months = years * 12;
-    const principal = Math.max(price - down, 0);
-    const r = (annualRate/100)/12;
-    let emi = 0;
-    if(months > 0 && principal > 0){
-      emi = r === 0 ? principal/months : (principal * r * Math.pow(1+r, months)) / (Math.pow(1+r, months) - 1);
+    const entries = HKInputs.read([["c-price","vehicle price"],["c-down","down payment",{"optional":true}],["c-rate","annual markup rate",{"optional":true}],["c-years","loan term",{"min":1,"integer":true}]]);
+    if(!entries){ HKInputs.invalidate("result-car", ["car-amount","car-price","car-down","car-financed","car-interest","car-total"], "carloan"); return; }
+    const [price, down, annualRate, years] = entries;
+    if (down > price) {
+      HKInputs.fieldError('c-down', 'Down payment cannot exceed the purchase price.');
+      HKInputs.invalidate("result-car", ["car-amount","car-price","car-down","car-financed","car-interest","car-total"], "carloan");
+      return;
     }
+    const months = years * 12;
+    const principal = price - down;
+    const emi = principal === 0 ? 0 : HKFinancial.emi(principal, annualRate, months);
     const total = emi * months;
+    if(!HKInputs.finite([principal, emi, total, total - principal, total + down], "c-price", "result-car", ["car-amount","car-price","car-down","car-financed","car-interest","car-total"], "carloan")) return;
     document.getElementById('car-amount').textContent = fmt(emi);
     document.getElementById('car-price').textContent = fmt(price);
     document.getElementById('car-down').textContent = fmt(down);
@@ -238,11 +272,10 @@
     document.getElementById('car-interest').textContent = fmt(total - principal);
     document.getElementById('car-total').textContent = fmt(total + down);
     document.getElementById('result-car').classList.add('show');
+    window.hkCalculatorMeasurement?.render("carloan", true);
   }
   ['c-price','c-down','c-rate','c-years'].forEach(id=>{
-    document.getElementById(id).addEventListener('input', ()=>{
-      if(document.getElementById('c-price').value !== '') calcCar();
-    });
+    document.getElementById(id).addEventListener('input', calcCar);
   });
 </script>
 </body>

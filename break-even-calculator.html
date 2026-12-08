@@ -3,23 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Break-Even Calculator — Units &amp; Revenue | Hisaab Kitab</title>
-<meta name="description" content="Calculate your break-even point in units and revenue from fixed costs, price per unit, and variable cost per unit. Free calculator for small businesses.">
+<title>Break-Even Calculator for Units and Revenue | Hisaab Kitab</title>
+<meta name="description" content="Estimate the number of sales and revenue needed to cover fixed and per-unit costs, and identify when no positive-volume break-even exists.">
 <link rel="canonical" href="https://hisaabkitab.net/break-even-calculator.html">
-<meta property="og:title" content="Break-Even Calculator — Hisaab Kitab">
-<meta property="og:description" content="Find your break-even point in units and revenue.">
+<meta property="og:title" content="Break-Even Calculator for Units and Revenue">
+<meta property="og:description" content="Estimate the number of sales and revenue needed to cover fixed and per-unit costs, and identify when no positive-volume break-even exists.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hisaabkitab.net/break-even-calculator.html">
-<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1SSYQEN5KC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1SSYQEN5KC');
-</script>
+<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
   :root{
     --ink:#1A1400; --sun:#FFC93C; --coral:#D42F57; --mint:#3DDC97;
     --paper:#FFF4D6; --cloud:#FFFFFF; --ink-soft:#6B6248;
@@ -86,12 +78,30 @@
     .card{ padding:20px 18px; }
   }
 </style>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/calculators.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/calculator-measurement.js"></script>
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="/"><span class="mark">₨</span><span class="name">Hisaab Kitab</span></a>
-    <nav class="site-nav"><a href="/">Calculators</a><a href="/#guides-section">Guides</a><a href="about.html">About</a></nav>
-  </header>
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" tabindex="-1" class="hk-calc-page">
 
   <div class="pagehead">
     <h1>Break-even calculator</h1>
@@ -99,7 +109,7 @@
     <p class="updated">Last updated: September 2026</p>
   </div>
 
-  <div class="toolbox">
+  <div class="toolbox hk-calc-scope">
     <div class="currency-picker">
       <label for="global-currency">Currency</label>
       <select id="global-currency">
@@ -114,29 +124,31 @@
       </select>
     </div>
     <div class="card">
+      <div class="hk-calc-pair">
       <form id="form-be">
         <div class="field-row">
           <label for="be-fixed">Fixed costs<span class="hint">Rent, salaries, and other costs that don't change with sales volume, per month</span></label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-fixed" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="be-fixed" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
           <label for="be-price">Selling price per unit</label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-price" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="be-price" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
           <label for="be-cost">Variable cost per unit<span class="hint">What it costs you to produce or acquire one unit</span></label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="be-cost" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="be-cost" placeholder="0" min="0"></div>
         </div>
       </form>
       <div class="result">
         <div class="result-main">
           <span class="label">Break-even point</span>
-          <span class="amount num" id="be-units">0 units</span>
+          <span class="amount num" id="be-units">—</span>
         </div>
         <table class="breakdown">
-          <tr><td>Contribution margin per unit</td><td class="num" id="be-margin">Rs 0</td></tr>
-          <tr><td>Break-even revenue</td><td class="num" id="be-revenue">Rs 0</td></tr>
+          <tr><td>Contribution margin per unit</td><td class="num" id="be-margin">—</td></tr>
+          <tr><td>Break-even revenue</td><td class="num" id="be-revenue">—</td></tr>
         </table>
+      </div>
       </div>
       <p class="note">This is the point where total revenue equals total costs — beyond this, each additional unit sold is profit.</p>
     </div>
@@ -183,10 +195,30 @@
     </div>
   </div>
 
-  <footer>
-    Hisaab Kitab · <a href="/">All calculators</a> · <a href="about.html">About</a>
-  </footer>
+  <section class="hk-reading hk-foundation" aria-labelledby="worked-example">
+  <div class="hk-reading-paper">
+    <h2 id="worked-example">Worked example</h2>
+    <p>PKR 6,000 in fixed costs and a PKR 200 contribution per unit require 30 sales to break even. At a PKR 500 selling price, the corresponding revenue is PKR 15,000.</p>
+    <p>Contribution is selling price minus variable cost per unit. Break-even revenue is sales at the threshold.</p>
+    <ul><li><a href="/guides/profit-margin-vs-markup/">Margin versus markup guide</a></li><li><a href="/profit-margin-calculator.html">Profit margin calculator</a></li></ul>
+  </div>
+</section>
+</main>
+  <footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
 
+<script src="/assets/js/financial-formulas.js"></script>
+<script src="/assets/js/financial-inputs.js"></script>
 <script>
   let currencySymbol = 'Rs';
   function fmt(n){ return currencySymbol + ' ' + Math.round(n).toLocaleString('en-US'); }
@@ -196,16 +228,20 @@
     calcBE();
   });
   function calcBE(){
-    const fixed = +document.getElementById('be-fixed').value || 0;
-    const price = +document.getElementById('be-price').value || 0;
-    const cost = +document.getElementById('be-cost').value || 0;
+    const entries = HKInputs.read([["be-fixed","fixed cost"],["be-price","selling price"],["be-cost","variable cost"]]);
+    if(!entries){ HKInputs.invalidate(null, ["be-units","be-margin","be-revenue"], "breakeven"); return; }
+    const [fixed, price, cost] = entries;
     const margin = price - cost;
     const units = margin > 0 ? Math.ceil(fixed / margin) : 0;
     const revenue = units * price;
-
-    document.getElementById('be-units').textContent = units.toLocaleString('en-PK') + ' units';
-    document.getElementById('be-margin').textContent = fmt(margin);
-    document.getElementById('be-revenue').textContent = fmt(revenue);
+    if(!HKInputs.finite([margin, units, revenue], "be-fixed", null, ["be-units","be-margin","be-revenue"], "breakeven")) return;
+    const clean = amount => Object.is(Math.round(amount), -0) ? 0 : amount;
+    const verdict = margin > 0 ? units.toLocaleString('en-PK') + ' units' :
+      fixed > 0 ? 'No attainable break-even' : margin === 0 ? 'Every sales volume' : 'Zero sales only';
+    document.getElementById('be-units').textContent = verdict;
+    document.getElementById('be-margin').textContent = fmt(clean(margin));
+    document.getElementById('be-revenue').textContent = margin <= 0 && (fixed > 0 || margin === 0) ? '—' : fmt(clean(revenue));
+    window.hkCalculatorMeasurement?.render("breakeven", true);
   }
   ['be-fixed','be-price','be-cost'].forEach(id=>document.getElementById(id).addEventListener('input',calcBE));
 </script>

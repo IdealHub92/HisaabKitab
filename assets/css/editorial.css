@@ -1,0 +1,185 @@
+.hk-directory-body {
+  margin: 0;
+  background: var(--hk-mist);
+}
+
+.hk-directory-intro {
+  padding: clamp(26px, 5vw, 56px) 0;
+  background: var(--hk-wash);
+  border-block-end: 1px solid var(--hk-rule);
+}
+
+.hk-directory h1,
+.hk-reading h1 {
+  margin: 0 0 0.4em;
+  color: var(--hk-navy);
+  font: 700 clamp(1.9rem, 5vw, 3.35rem)/1.13 var(--hk-font-editorial);
+}
+
+.hk-directory-intro p {
+  max-inline-size: 65ch;
+  margin: 0.55em 0 0;
+  color: var(--hk-slate);
+}
+
+.hk-directory-content {
+  padding-block: var(--hk-space-8) var(--hk-space-12);
+}
+
+.hk-directory-section + .hk-directory-section {
+  margin-block-start: var(--hk-space-8);
+}
+
+.hk-directory h2,
+.hk-reading h2 {
+  color: var(--hk-navy);
+  font: 700 clamp(1.25rem, 3vw, 1.65rem)/1.25 var(--hk-font-ui);
+}
+
+.hk-directory h2 {
+  margin: 0 0 var(--hk-space-3);
+}
+
+.hk-directory-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: var(--hk-space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hk-directory-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--hk-space-1);
+  height: 100%;
+}
+
+.hk-reading {
+  padding: clamp(20px, 4vw, 44px) var(--hk-mobile-gutter);
+  background: var(--hk-mist);
+}
+
+.hk-reading-paper {
+  max-inline-size: 53rem;
+  margin-inline: auto;
+  padding: clamp(16px, 4vw, 42px);
+  border: 1px solid var(--hk-rule);
+  border-radius: var(--hk-radius-panel);
+  background: var(--hk-white);
+  color: var(--hk-navy);
+  line-height: var(--hk-line-article);
+  overflow-wrap: anywhere;
+}
+
+.hk-guide-article {
+  font-family: var(--hk-font-editorial);
+  font-size: clamp(1rem, 1.8vw, var(--hk-type-article));
+}
+
+.hk-reading h2 {
+  margin: 1.5em 0 0.35em;
+}
+
+.hk-reading p {
+  margin: 0 0 0.85em;
+}
+
+.hk-reading ul {
+  padding-inline-start: 1.25em;
+}
+
+.hk-reading li + li {
+  margin-block-start: 0.35em;
+}
+
+.hk-reading a:not(.hk-button),
+.hk-directory-intro a {
+  color: var(--hk-emerald);
+  text-decoration: underline;
+  text-underline-offset: 0.17em;
+}
+
+.hk-reading-back,
+.hk-reading .eyebrow,
+.hk-reading .updated,
+.hk-reading .hk-tool-instruction {
+  font: 600 var(--hk-type-small)/1.55 var(--hk-font-ui);
+}
+
+.hk-reading-back {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--hk-touch-min);
+}
+
+.hk-reading .eyebrow {
+  display: block;
+  color: var(--hk-emerald);
+  margin-block: var(--hk-space-3) var(--hk-space-2);
+}
+
+.hk-reading .lede,
+.hk-reading .updated {
+  color: var(--hk-slate);
+}
+
+.hk-reading .callout,
+.hk-reading .cta,
+.hk-reading .contact-box {
+  margin-block: var(--hk-space-5);
+  padding: var(--hk-space-4);
+  background: var(--hk-wash);
+  border-inline-start: 3px solid var(--hk-emerald);
+  border-radius: var(--hk-radius-control);
+}
+
+.hk-reading .hk-tool-instruction {
+  margin-block: var(--hk-space-2) 0;
+}
+
+.hk-reading-paper > :last-child,
+.hk-reading .callout > :last-child,
+.hk-reading .contact-box > :last-child {
+  margin-block-end: 0;
+}
+
+.hk-reading table {
+  inline-size: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font: 400 clamp(0.875rem, 2vw, 1rem)/1.45 var(--hk-font-ui);
+}
+
+.hk-reading caption {
+  padding-block-end: var(--hk-space-2);
+  color: var(--hk-slate);
+  text-align: start;
+}
+
+.hk-reading th,
+.hk-reading td {
+  padding: clamp(5px, 1.4vw, 12px);
+  border-block-end: 1px solid var(--hk-rule);
+  text-align: start;
+  vertical-align: top;
+}
+
+.hk-reading th {
+  background: var(--hk-wash);
+}
+
+.hk-reading th:first-child {
+  width: 49%;
+}
+
+.hk-reading th:nth-child(2) {
+  width: 17%;
+}
+
+.hk-reading .num {
+  font-variant-numeric: tabular-nums;
+}

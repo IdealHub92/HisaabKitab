@@ -1,0 +1,127 @@
+
+/* Homepage discovery only. The legacy calculator workbench remains as implemented. */
+.hk-home-discovery [hidden] { display: none; }
+
+.hk-home-intro {
+  background: var(--hk-wash);
+  border-block-end: 1px solid var(--hk-rule);
+  padding-block: var(--hk-space-8);
+}
+
+.hk-home-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--hk-space-8);
+}
+
+.hk-home-page-title,
+.hk-home-kicker {
+  margin: 0 0 var(--hk-space-2);
+  color: var(--hk-emerald);
+  font: 750 var(--hk-type-small) / 1.35 var(--hk-font-ui);
+}
+
+.hk-home-page-title { margin-block-end: var(--hk-space-1); }
+
+.hk-home-kicker {
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+.hk-home-intro .hk-hero-title {
+  margin-block-end: var(--hk-space-3);
+  color: var(--hk-navy);
+}
+
+.hk-home-lede {
+  margin: 0;
+  color: var(--hk-slate);
+}
+
+.hk-home-searchline,
+.hk-home-section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--hk-space-2);
+}
+
+.hk-home-searchline .hk-input { flex: 1 1 0; }
+.hk-home-searchline .hk-button { flex: none; }
+.hk-home-intro .hk-help { margin: var(--hk-space-2) 0 0; }
+
+#home-search-results {
+  margin-block: var(--hk-space-2);
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+#home-search-results a,
+.hk-home-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--hk-touch-min);
+  color: var(--hk-emerald);
+  font-weight: 650;
+  text-underline-offset: .18em;
+}
+
+#home-search-results a { inline-size: 100%; }
+
+.hk-home-section { padding-block: var(--hk-space-6); }
+.hk-home-section + .hk-home-section { border-block-start: 1px solid var(--hk-rule); }
+
+.hk-home-section-title {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-block-end: var(--hk-space-2);
+}
+
+.hk-home-section-title .hk-heading { margin: 0; }
+.hk-home-discovery .hk-card-icon svg { inline-size: 74%; block-size: 74%; }
+.hk-home-categories { display: flex; flex-wrap: wrap; gap: 0 var(--hk-space-4); }
+.hk-directory-group { margin-block-start: var(--hk-space-4); }
+.hk-directory-group h3 { margin-block: 0 var(--hk-space-2); }
+#calculator-workspace { scroll-margin-block-start: var(--hk-space-3); }
+
+.hk-home-guides.guides {
+  inline-size: min(var(--hk-container-max), calc(100% - 2 * var(--hk-gutter)));
+  max-inline-size: none;
+  margin: var(--hk-space-8) auto;
+  padding: var(--hk-space-5);
+  border: 1px solid var(--hk-rule);
+  border-radius: var(--hk-radius-panel);
+  background: var(--hk-wash);
+}
+
+.hk-home-guides .guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--hk-space-3);
+}
+
+.hk-home-guides .hk-guide-featured { grid-template-columns: repeat(2,minmax(0,1fr)); }
+
+.hk-home-guides a.guide-card {
+  min-block-size: var(--hk-touch-min);
+  border: 1px solid var(--hk-rule);
+  border-radius: var(--hk-radius-card);
+  box-shadow: none;
+  background: var(--hk-white);
+  color: var(--hk-navy);
+  overflow-wrap: anywhere;
+}
+
+.hk-home-guides a.guide-card:hover { border-color: var(--hk-emerald); }
+.hk-home-guides .guide-card .g-title { color: var(--hk-navy); }
+.hk-home-guides .guide-card .g-desc,
+.hk-home-guides .sub { color: var(--hk-slate); }
+
+@media (max-width: 760px) {
+  .hk-home-intro { padding-block: var(--hk-space-5); }
+  .hk-home-intro-grid { grid-template-columns: minmax(0,1fr); gap: var(--hk-space-4); }
+  .hk-text-intro .hk-hero-title { max-inline-size: 14ch; }
+  .hk-home-section { padding-block: var(--hk-space-5); }
+  .hk-home-guides.guides { inline-size: calc(100% - 2 * var(--hk-mobile-gutter)); }
+  .hk-home-guides .guide-grid { grid-template-columns: minmax(0,1fr); }
+}

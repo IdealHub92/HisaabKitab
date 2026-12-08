@@ -3,23 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Discount Calculator — Final Price &amp; Savings | Hisaab Kitab</title>
-<meta name="description" content="Calculate your sale price and savings with our free discount calculator. Enter the original price and discount percentage for an instant result.">
+<title>Discount Calculator for Sale Price and Savings | Hisaab Kitab</title>
+<meta name="description" content="Calculate the sale price and savings from an original price and discount percentage. Includes a worked shopping example.">
 <link rel="canonical" href="https://hisaabkitab.net/discount-calculator.html">
-<meta property="og:title" content="Discount Calculator — Hisaab Kitab">
-<meta property="og:description" content="Final price and savings from an original price and discount percentage.">
+<meta property="og:title" content="Discount Calculator for Sale Price and Savings">
+<meta property="og:description" content="Calculate the sale price and savings from an original price and discount percentage. Includes a worked shopping example.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hisaabkitab.net/discount-calculator.html">
-<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc" />
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1SSYQEN5KC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1SSYQEN5KC');
-</script>
+<meta name="google-site-verification" content="IwTqPPjywtGz1IdvcccgyLyuj_soSixiV_cKMhEganc">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
   :root{
     --ink:#1A1400; --sun:#FFC93C; --coral:#D42F57; --mint:#3DDC97;
     --paper:#FFF4D6; --cloud:#FFFFFF; --ink-soft:#6B6248;
@@ -81,12 +73,30 @@
     .card{ padding:20px 18px; }
   }
 </style>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/calculators.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/calculator-measurement.js"></script>
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="/"><span class="mark">₨</span><span class="name">Hisaab Kitab</span></a>
-    <nav class="site-nav"><a href="/">Calculators</a><a href="/#guides-section">Guides</a><a href="about.html">About</a></nav>
-  </header>
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" tabindex="-1" class="hk-calc-page">
 
   <div class="pagehead">
     <h1>Discount calculator</h1>
@@ -94,7 +104,7 @@
     <p class="updated">Last updated: September 2026</p>
   </div>
 
-  <div class="toolbox">
+  <div class="toolbox hk-calc-scope">
     <div class="currency-picker">
       <label for="global-currency">Currency</label>
       <select id="global-currency">
@@ -109,25 +119,27 @@
       </select>
     </div>
     <div class="card">
+      <div class="hk-calc-pair">
       <form id="form-discount">
         <div class="field-row">
           <label for="d-price">Original price</label>
-          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" inputmode="decimal" id="d-price" placeholder="0" min="0"></div>
+          <div class="field-box"><span class="prefix currency-prefix">Rs</span><input type="number" step="any" inputmode="decimal" id="d-price" placeholder="0" min="0"></div>
         </div>
         <div class="field-row">
           <label for="d-pct">Discount</label>
-          <div class="field-box"><input type="number" inputmode="decimal" id="d-pct" placeholder="0" min="0" max="100"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
+          <div class="field-box"><input type="number" step="any" inputmode="decimal" id="d-pct" placeholder="0" min="0" max="100"><span class="prefix" style="margin-left:6px;margin-right:0">%</span></div>
         </div>
       </form>
       <div class="result">
         <div class="result-main">
           <span class="label">Final price</span>
-          <span class="amount num" id="d-final">Rs 0</span>
+          <span class="amount num" id="d-final">—</span>
         </div>
         <table class="breakdown">
-          <tr><td>Original price</td><td class="num" id="d-orig">Rs 0</td></tr>
-          <tr><td>You save</td><td class="num" id="d-save">Rs 0</td></tr>
+          <tr><td>Original price</td><td class="num" id="d-orig">—</td></tr>
+          <tr><td>You save</td><td class="num" id="d-save">—</td></tr>
         </table>
+      </div>
       </div>
     </div>
   </div>
@@ -157,10 +169,30 @@
     </div>
   </div>
 
-  <footer>
-    Hisaab Kitab · <a href="/">All calculators</a> · <a href="about.html">About</a>
-  </footer>
+  <section class="hk-reading hk-foundation" aria-labelledby="worked-example">
+  <div class="hk-reading-paper">
+    <h2 id="worked-example">Worked example</h2>
+    <p>A PKR 2,500 item at 20% off costs PKR 2,000. The saving is PKR 500: multiply PKR 2,500 by 0.20, then subtract that amount from the original price.</p>
+    <p>Compare the checkout total if delivery charges or another discount apply separately.</p>
+    <ul><li><a href="/guides/discounts-and-percentage-changes/">Discount and percentage guide</a></li><li><a href="/percentage-calculator.html">Percentage calculator</a></li></ul>
+  </div>
+</section>
+</main>
+  <footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
 
+<script src="/assets/js/financial-formulas.js"></script>
+<script src="/assets/js/financial-inputs.js"></script>
 <script>
   let currencySymbol = 'Rs';
   function fmt(n){ return currencySymbol + ' ' + Math.round(n).toLocaleString('en-US'); }
@@ -170,13 +202,16 @@
     calcDiscount();
   });
   function calcDiscount(){
-    const price = +document.getElementById('d-price').value || 0;
-    const pct = +document.getElementById('d-pct').value || 0;
+    const entries = HKInputs.read([["d-price","price"],["d-pct","discount percentage",{"max":100}]]);
+    if(!entries){ HKInputs.invalidate(null, ["d-final","d-orig","d-save"], "discount"); return; }
+    const [price, pct] = entries;
     const save = price * (pct/100);
     const final = price - save;
+    if(!HKInputs.finite([price, save, final], "d-price", null, ["d-final","d-orig","d-save"], "discount")) return;
     document.getElementById('d-final').textContent = fmt(final);
     document.getElementById('d-orig').textContent = fmt(price);
     document.getElementById('d-save').textContent = fmt(save);
+    window.hkCalculatorMeasurement?.render("discount", true);
   }
   ['d-price','d-pct'].forEach(id=>document.getElementById(id).addEventListener('input',calcDiscount));
 </script>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hisaabkitab.net/</loc>
@@ -11,14 +11,6 @@
   <url>
     <loc>https://hisaabkitab.net/privacy.html</loc>
     <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://hisaabkitab.net/tax-slabs-2026-27.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hisaabkitab.net/zakat-guide.html</loc>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hisaabkitab.net/car-loan-calculator.html</loc>
@@ -55,5 +47,41 @@
   <url>
     <loc>https://hisaabkitab.net/disclaimer.html</loc>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/calculators/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/guides/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/compound-growth-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/emi-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/monthly-budget-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/savings-goal-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/guides/emi-total-repayment/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/guides/savings-goal/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/guides/compound-growth/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/guides/monthly-budget/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/guides/profit-margin-vs-markup/</loc>
+  </url>
+  <url>
+    <loc>https://hisaabkitab.net/guides/discounts-and-percentage-changes/</loc>
   </url>
 </urlset>

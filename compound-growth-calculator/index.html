@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-PK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compound growth calculator | Hisaab Kitab</title>
+  <meta name="description" content="Illustrate compound growth in PKR with an assumed nominal annual rate, compounding frequency and optional recurring contributions.">
+  <link rel="canonical" href="https://hisaabkitab.net/compound-growth-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Compound growth calculator | Hisaab Kitab">
+  <meta property="og:description" content="Illustrate compound growth in PKR with an assumed nominal annual rate, compounding frequency and optional recurring contributions.">
+  <meta property="og:url" content="https://hisaabkitab.net/compound-growth-calculator/">
+  <meta property="og:image" content="https://hisaabkitab.net/assets/brand/apple-touch-icon.png">
+  <meta property="og:image:alt" content="Hisaab Kitab Ledger Fold mark">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <link rel="stylesheet" href="/assets/css/expansion-calculators.css">
+  <script src="/assets/js/financial-formulas.js" defer></script>
+  <script src="/assets/js/expansion-calculators.js" defer></script>
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="module" src="/assets/js/expansion-measurement.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hisaabkitab.net/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://hisaabkitab.net/calculators/"},{"@type":"ListItem","position":3,"name":"Compound growth calculator","item":"https://hisaabkitab.net/compound-growth-calculator/"}]}</script>
+</head>
+<body class="hk-directory-body">
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" class="hk-directory hk-expansion hk-foundation" tabindex="-1">
+    <div class="hk-directory-intro">
+      <div class="hk-container">
+        <nav class="hk-expansion-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/calculators/">Calculators</a></li><li aria-current="page">Compound growth calculator</li></ol></nav>
+        <h1>Compound growth calculator</h1>
+        <p>Illustrate compound growth in PKR with an assumed nominal annual rate, compounding frequency and optional recurring contributions.</p>
+      </div>
+    </div>
+    <div class="hk-container">
+      <noscript><p>This calculator requires JavaScript. You can use the worked example and method below.</p></noscript>
+      <div class="hk-expansion-workspace">
+        <form class="hk-expansion-panel" data-calculator-form="compound-growth" novalidate hidden>
+          <h2>Enter your figures</h2>
+          <div class="hk-expansion-fields">
+            <div><label for="input-initial">Initial amount (PKR)</label><input id="input-initial" data-field="initial" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-initial-error" required><div class="hk-expansion-error" id="input-initial-error"></div></div>
+            <div><label for="input-rate">Nominal annual growth rate (%)</label><input id="input-rate" data-field="rate" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-rate-error" required><div class="hk-expansion-error" id="input-rate-error"></div></div>
+            <div><label for="input-years">Duration (years)</label><input id="input-years" data-field="years" type="number" inputmode="numeric" min="1" step="1" aria-describedby="input-years-error" required><div class="hk-expansion-error" id="input-years-error"></div></div>
+            <div><label for="input-frequency">Compounding frequency</label><select id="input-frequency" data-field="frequency" aria-describedby="input-frequency-error"><option value="12">Monthly</option><option value="4">Quarterly</option><option value="1">Annually</option></select><div class="hk-expansion-error" id="input-frequency-error"></div></div>
+            <div><label for="input-recurring">Contribution per compounding period (PKR, optional)</label><input id="input-recurring" data-field="recurring" type="number" inputmode="decimal" min="0" step="any" aria-describedby="input-recurring-error"><div class="hk-expansion-error" id="input-recurring-error"></div></div>
+          </div>
+          <div class="hk-expansion-actions">
+            <button class="hk-button" type="submit">Calculate</button>
+            <button class="hk-button hk-button--secondary" type="reset">Reset</button>
+          </div>
+          <p class="hk-expansion-summary" id="expansion-message" role="status"></p>
+        </form>
+        <section class="hk-expansion-panel hk-expansion-results" data-calculator-results aria-labelledby="expansion-result-title" hidden>
+          <h2 id="expansion-result-title">Results</h2>
+          <dl>
+            <dt>Illustrative final amount</dt><dd data-result="total" data-unit="money"></dd>
+            <dt>Total contributions</dt><dd data-result="contributed" data-unit="money"></dd>
+            <dt>Illustrative growth</dt><dd data-result="interest" data-unit="money"></dd>
+          </dl>
+        </section>
+      </div>
+      <div class="hk-expansion-copy">
+        <section><h2>Worked example</h2><p>Start with PKR 100,000 for two years at an illustrative 10% nominal annual rate, compounded annually, and add PKR 10,000 at each year-end. The balance is PKR 120,000 after year one and PKR 142,000 after year two. Contributions total PKR 120,000 and illustrated growth is PKR 22,000.</p></section>
+        <section><h2>How the calculation works</h2><p>Divide the nominal annual rate by the number of compounding periods per year. Growth compounds at the end of each period. An optional contribution is added after that period’s growth. Total contributions include the initial amount and all periodic additions. At 0% the final amount equals those contributions.</p></section>
+        <section><h2>Assumptions and limitations</h2><p>This hypothetical illustration assumes a constant nonnegative rate, no withdrawals, fees, taxes or inflation. The nominal rate is the input before compounding, so the effective annual growth can differ when there is more than one compounding period. Actual returns can vary or be negative.</p></section>
+        <section><h2>Related tools and guides</h2><ul class="hk-expansion-related"><li><a href="/savings-goal-calculator/">Savings goal calculator</a></li><li><a href="/guides/compound-growth/">Compound growth explained</a></li></ul></section>
+      </div>
+    </div>
+  </main>
+<footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
