@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-PK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cash vs installment calculator | Hisaab Kitab</title>
+  <meta name="description" content="Compare two actual purchase quotes in PKR, including down payment, regular installments, any additional final payment and fees.">
+  <link rel="canonical" href="https://hisaabkitab.net/cash-vs-installment-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cash vs installment calculator | Hisaab Kitab">
+  <meta property="og:description" content="Compare two actual purchase quotes in PKR, including down payment, regular installments, any additional final payment and fees.">
+  <meta property="og:url" content="https://hisaabkitab.net/cash-vs-installment-calculator/">
+  <meta property="og:image" content="https://hisaabkitab.net/assets/brand/apple-touch-icon.png">
+  <meta property="og:image:alt" content="Hisaab Kitab Ledger Fold mark">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <link rel="stylesheet" href="/assets/css/expansion-calculators.css">
+  <script type="module" src="/assets/js/area-fuel-calculators.js"></script>
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hisaabkitab.net/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://hisaabkitab.net/calculators/"},{"@type":"ListItem","position":3,"name":"Cash vs installment calculator","item":"https://hisaabkitab.net/cash-vs-installment-calculator/"}]}</script>
+  <noscript><style>[data-extra-calculator] { display: none; }</style></noscript>
+</head>
+<body class="hk-directory-body">
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" class="hk-directory hk-expansion hk-foundation" tabindex="-1">
+    <div class="hk-directory-intro">
+      <div class="hk-container">
+        <nav class="hk-expansion-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/calculators/">Calculators</a></li><li aria-current="page">Cash vs installment calculator</li></ol></nav>
+        <h1>Cash vs installment calculator</h1>
+        <p>Compare two actual purchase quotes in PKR, including down payment, regular installments, any additional final payment and fees.</p>
+      </div>
+    </div>
+    <div class="hk-container">
+      <noscript><p>This calculator requires JavaScript. You can use the worked example and method below.</p></noscript>
+      <div class="hk-expansion-workspace">
+        <form class="hk-expansion-panel" data-extra-calculator="cash-vs-installment-calculator" inert>
+          <h2>Enter your figures</h2>
+          <div class="hk-expansion-fields">
+            <div><label for="cash">Cash purchase price (PKR)</label><input id="cash" name="cash" type="number" inputmode="decimal" min="0" step="any"  required></div>
+            <div><label for="deposit">Installment down payment (PKR)</label><input id="deposit" name="deposit" type="number" inputmode="decimal" min="0" step="any"  required></div>
+            <div><label for="payment">Regular installment (PKR)</label><input id="payment" name="payment" type="number" inputmode="decimal" min="0" step="any"  required></div>
+            <div><label for="count">Number of regular installments</label><input id="count" name="count" type="number" inputmode="decimal" min="0" step="1"  required></div>
+            <div><label for="final">Additional final payment (PKR, optional)</label><input id="final" name="final" type="number" inputmode="decimal" min="0" step="any" ></div>
+            <div><label for="fees">Mandatory fees not already included (PKR, optional)</label><input id="fees" name="fees" type="number" inputmode="decimal" min="0" step="any" ></div>
+          </div>
+          <div class="hk-expansion-actions">
+            <button class="hk-button" type="submit">Calculate</button>
+            <button class="hk-button hk-button--secondary" type="reset">Reset</button>
+          </div>
+          <p class="hk-expansion-summary" id="expansion-message" role="status"></p>
+        </form>
+        <section class="hk-expansion-panel hk-expansion-results" data-calculator-results aria-labelledby="expansion-result-title" hidden>
+          <h2 id="expansion-result-title">Results</h2>
+          <dl>
+            <div data-result-row><dt>Total installment purchase cost (PKR)</dt><dd data-result="total" data-money></dd></div>
+            <div data-result-row><dt>Difference from cash price (PKR)</dt><dd data-result="difference" data-money></dd></div>
+            <div data-result-row><dt>Difference as percentage of cash price (%)</dt><dd data-result="percent"></dd></div>
+            <div data-result-row><dt>Lower nominal purchase cost</dt><dd data-result="lower"></dd></div>
+          </dl>
+        </section>
+      </div>
+      <div class="hk-expansion-copy">
+        <section><h2>Worked example</h2><p>A hypothetical cash quote of PKR 100,000 compares with PKR 20,000 upfront, 10 payments of PKR 8,500 and PKR 2,000 in separate mandatory fees. The installment quote totals PKR 107,000. Cash costs PKR 7,000 less, a 7% installment premium.</p></section>
+        <section><h2>Which payments should I enter?</h2><p>Copy the amounts from written quotes for the same purchase. Count regular payments only once. If a final payment replaces a regular payment, exclude that payment from the regular count and enter its full amount as the final payment. Include mandatory fees only if they are outside the listed payments. Leave optional fields blank if none apply.</p></section>
+        <section><h2>How the comparison works</h2><p>Add the down payment, regular installment amount multiplied by its count, additional final payment and separate fees. Subtract the cash quote from that sum. A negative difference is an installment saving. Divide the signed difference by a positive cash price for the percentage. With a zero cash price, the percentage is undefined. This nominal comparison does not estimate APR, time value, affordability or eligibility.</p></section>
+        <section><h2>Sources and related tools</h2><p>Use the seller’s written quotes. For bank financing, consult the applicable <a href="https://www.sbp.org.pk/assets/documents/press-release/Pr-PDR-14-Jun-16.pdf">SBP product disclosure guidance</a> and the lender’s Key Fact Statement. See <a href="/emi-calculator/">EMI calculator</a>, <a href="/car-loan-calculator.html">Car loan calculator</a> and <a href="/guides/emi-total-repayment/">EMI and total repayment</a>.</p></section>
+      </div>
+    </div>
+  </main>
+<footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
