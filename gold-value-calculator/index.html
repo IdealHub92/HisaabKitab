@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-PK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual gold value calculator | Hisaab Kitab</title>
+  <meta name="description" content="Estimate nominal gold metal value from your weight, item purity and a manually entered PKR reference quote with its own unit and purity.">
+  <link rel="canonical" href="https://hisaabkitab.net/gold-value-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Manual gold value calculator | Hisaab Kitab">
+  <meta property="og:description" content="Estimate nominal gold metal value from your weight, item purity and a manually entered PKR reference quote with its own unit and purity.">
+  <meta property="og:url" content="https://hisaabkitab.net/gold-value-calculator/">
+  <meta property="og:image" content="https://hisaabkitab.net/assets/brand/apple-touch-icon.png">
+  <meta property="og:image:alt" content="Hisaab Kitab Ledger Fold mark">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/editorial.css">
+  <link rel="stylesheet" href="/assets/css/analytics-preferences.css">
+  <link rel="stylesheet" href="/assets/css/expansion-calculators.css">
+  <script type="module" src="/assets/js/area-fuel-calculators.js"></script>
+  <script type="module" src="/assets/js/analytics-preferences.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hisaabkitab.net/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://hisaabkitab.net/calculators/"},{"@type":"ListItem","position":3,"name":"Manual gold value calculator","item":"https://hisaabkitab.net/gold-value-calculator/"}]}</script>
+  <noscript><style>[data-extra-calculator] { display: none; }</style></noscript>
+</head>
+<body class="hk-directory-body">
+  <a class="hk-skip-link" href="#hk-main">Skip to content</a>
+<header class="hk-shell hk-shell-header hk-foundation">
+  <div class="hk-container">
+    <a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-light.svg" width="198" height="42" alt="Hisaab Kitab home"></a>
+    <button class="hk-button hk-button--secondary hk-menu-toggle" type="button" aria-expanded="false" aria-controls="hk-primary-nav" hidden>Menu</button>
+    <nav class="hk-shell-nav" id="hk-primary-nav" aria-label="Primary"><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a></nav>
+  </div>
+</header>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/analytics-banner.js"></script>
+  <main id="hk-main" class="hk-directory hk-expansion hk-foundation" tabindex="-1">
+    <div class="hk-directory-intro">
+      <div class="hk-container">
+        <nav class="hk-expansion-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/calculators/">Calculators</a></li><li aria-current="page">Manual gold value calculator</li></ol></nav>
+        <h1>Manual gold value calculator</h1>
+        <p>Estimate nominal gold metal value from your weight, item purity and a manually entered PKR reference quote with its own unit and purity.</p>
+      </div>
+    </div>
+    <div class="hk-container">
+      <noscript><p>This calculator requires JavaScript. You can use the worked example and method below.</p></noscript>
+      <div class="hk-expansion-workspace">
+        <form class="hk-expansion-panel" data-extra-calculator="gold-value-calculator" inert>
+          <h2>Enter your figures</h2>
+          <div class="hk-expansion-fields">
+            <div><label for="weight">Net metal weight</label><input id="weight" name="weight" type="number" inputmode="decimal" min="0" step="any"  required></div>
+            <div><label for="weight-unit">Weight unit</label><select id="weight-unit" name="weight-unit"><option value="g">Gram</option><option value="tola">Tola (11.6638 g)</option><option value="kp">Non-standard tola (12.5 g, explicitly documented only)</option><option value="oz">Troy ounce</option></select></div>
+            <div><label for="item-purity">Item purity</label><input id="item-purity" name="item-purity" type="number" inputmode="decimal" min="0" step="any"  required></div>
+            <div><label for="item-scale">Item purity unit</label><select id="item-scale" name="item-scale"><option value="fineness">Fineness (parts per 1,000)</option><option value="karat">Nominal karat (parts per 24)</option></select></div>
+            <div><label for="quote">Reference quote (PKR per selected unit)</label><input id="quote" name="quote" type="number" inputmode="decimal" min="0" step="any"  required></div>
+            <div><label for="quote-unit">Reference quote unit</label><select id="quote-unit" name="quote-unit"><option value="g">Gram</option><option value="tola">Tola (11.6638 g)</option><option value="kp">Non-standard tola (12.5 g, explicitly documented only)</option><option value="oz">Troy ounce</option><option value="10g">10 grams</option></select></div>
+            <div><label for="quote-purity">Reference quote purity</label><input id="quote-purity" name="quote-purity" type="number" inputmode="decimal" min="0" step="any"  required></div>
+            <div><label for="quote-scale">Reference purity unit</label><select id="quote-scale" name="quote-scale"><option value="fineness">Fineness (parts per 1,000)</option><option value="karat">Nominal karat (parts per 24)</option></select></div>
+          </div>
+          <div class="hk-expansion-actions">
+            <button class="hk-button" type="submit">Calculate</button>
+            <button class="hk-button hk-button--secondary" type="reset">Reset</button>
+          </div>
+          <p class="hk-expansion-summary" id="expansion-message" role="status"></p>
+        </form>
+        <section class="hk-expansion-panel hk-expansion-results" data-calculator-results aria-labelledby="expansion-result-title" hidden>
+          <h2 id="expansion-result-title">Results</h2>
+          <dl>
+            <div data-result-row><dt>Estimated nominal metal value (PKR)</dt><dd data-result="value" data-money></dd></div>
+            <div data-result-row><dt>Net metal weight (g)</dt><dd data-result="grams"></dd></div>
+            <div data-result-row><dt>Estimated fine gold (g)</dt><dd data-result="fineGrams"></dd></div>
+            <div data-result-row><dt>Reference price per fine gram (PKR/g)</dt><dd data-result="pureRate" data-money></dd></div>
+          </dl>
+        </section>
+      </div>
+      <div class="hk-expansion-copy">
+        <section><h2>Worked example</h2><p>For 10 g of 750-fineness metal, the fine gold mass is 7.5 g. A hypothetical quote of PKR 99,900 per 10 g at 999 fineness is PKR 10,000 per fine gram. The estimated nominal value is PKR 75,000.</p></section>
+        <section><h2>How the calculation works</h2><p>Convert net metal weight to grams and multiply by the item purity fraction. Convert the quote unit to grams and multiply by the quote purity fraction, then divide the quoted price by that fine gold mass. Multiply this normalized price by the item’s fine gold mass. Fineness is parts per 1,000. Nominal karat is parts per 24. Enter measured fineness when known, especially for a reference quote labeled 24K but specified as 999 or 999.9.</p></section>
+        <section><h2>Weight conventions and limitations</h2><p>The standard tola option uses 11.6638 g. The Competition Commission of Pakistan documents a 12.5 g convention in parts of Khyber Pakhtunkhwa. Select it only when the seller or written document explicitly defines the entered tola as 12.5 g. For a quote with an unclear unit, confirm its gram equivalent before calculating. One troy ounce is 31.1034768 g. Exclude gems and other nonmetal parts from the entered weight. This estimate excludes workmanship, dealer spreads and other charges. It does not verify purity, quote live prices or guarantee resale value.</p></section>
+        <section><h2>Sources and related tools</h2><p><a href="https://www.sindhlaws.gov.pk/Setup/Publications_SindhCode/PUB-16-000006.pdf#page=81">Sindh conversion table</a>, <a href="https://cc.gov.pk/assets/images/Downloads/assessment_studies/Gold%20Report.pdf#page=46">Competition Commission of Pakistan gold market study</a>, <a href="https://www.nist.gov/pml/owm/metric-si/unit-conversion/precious-metals-conversion-information">NIST mass conversions</a>, and <a href="https://www.lbma.org.uk/wonders-of-gold/items/purity-of-gold">LBMA purity reference</a>. See the <a href="/calculators/">calculator directory</a>.</p></section>
+      </div>
+    </div>
+  </main>
+<footer class="hk-shell hk-shell-footer hk-foundation">
+  <div class="hk-container">
+    <ul class="hk-footer-grid" aria-label="Footer links">
+      <li class="hk-footer-brand"><a class="hk-brand" href="/"><img src="/assets/brand/ledger-fold-dark.svg" width="198" height="42" alt="Hisaab Kitab home"></a><p>Smart Calculations. Better Decisions.</p></li>
+      <li><h2>Popular calculators</h2><a href="/emi-calculator/">EMI</a><a href="/car-loan-calculator.html">Car loan</a><a href="/home-loan-calculator.html">Home loan</a><a href="/percentage-calculator.html">Percentage</a><a href="/profit-margin-calculator.html">Profit margin</a></li>
+      <li><h2>Calculator categories</h2><a href="/calculators/">All calculators</a><a href="/calculators/#loans">Loans and installments</a><a href="/calculators/#business">Business finance</a><a href="/calculators/#everyday">Everyday calculators</a></li>
+      <li><h2>Knowledge Centre</h2><a href="/guides/">All guides</a></li>
+      <li><h2>Company</h2><a href="/about.html">About</a><a href="/contact.html">Contact</a></li>
+      <li><h2>Legal</h2><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><button class="hk-consent-opener" type="button" id="hk-analytics-preferences" aria-haspopup="dialog" hidden>Analytics preferences</button></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

@@ -48,7 +48,15 @@
     "label": "Currency conversion",
     "fallback": "#calculator-workspace",
     "terms": "currency conversion exchange rate forex fx usd dollar rupee pkr sar aed"
-  }
+  },
+  { id: "savings-goal-calculator", label: "Savings goal calculator", fallback: "/savings-goal-calculator/", terms: "savings goal target contribution monthly" },
+  { id: "compound-growth-calculator", label: "Compound growth calculator", fallback: "/compound-growth-calculator/", terms: "compound growth recurring contribution compounding" },
+  { id: "monthly-budget-calculator", label: "Monthly budget calculator", fallback: "/monthly-budget-calculator/", terms: "monthly budget income spending savings balance" },
+  { id: "marla-converter", label: "Marla and land area converter", fallback: "/marla-converter/", terms: "kanal plot property square feet yards metres" },
+  { id: "fuel-cost-calculator", label: "Fuel cost calculator", fallback: "/fuel-cost-calculator/", terms: "fuel petrol diesel trip travel mileage commute litres" },
+  {"id": "cash-vs-installment-calculator", "label": "Cash vs installment calculator", "fallback": "/cash-vs-installment-calculator/", "terms": "cash installment instalment qist cash price down payment fees"},
+  {"id": "roi-calculator", "label": "Business ROI calculator", "fallback": "/roi-calculator/", "terms": "roi investment return business proceeds gain loss"},
+  {"id": "gold-value-calculator", "label": "Manual gold value calculator", "fallback": "/gold-value-calculator/", "terms": "gold value tola gram troy ounce karat fineness jewellery"}
 ];
   const form = document.getElementById('home-calculator-search');
   const input = document.getElementById('home-search');
